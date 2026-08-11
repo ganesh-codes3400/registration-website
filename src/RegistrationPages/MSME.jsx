@@ -15,6 +15,7 @@ import {
   // Star,
 
 } from "lucide-react";
+import SEO from '../SEO'
 import NavbarPage from "../NavbarPage";
 import Footer from "../Footer";
 import { FaWhatsapp, FaArrowRight } from "react-icons/fa";
@@ -102,6 +103,12 @@ export default function MSME() {
       `}</style>
 
       <div className="msme-page bg-[#FAFAF7] text-[#101B33]">
+        <SEO
+  title="MSME Registration in India"
+  description="Get MSME Registration in India with complete assistance for Udyam Registration, documentation and application filing for your business."
+  canonical="https://www.registration-s.com/msme-registration"
+  keywords="MSME Registration, MSME Registration India, Udyam Registration, Online MSME Registration, MSME Certificate"
+/>
         <NavbarPage />
 
         {/* ---------------------------------------------------------- HERO */}

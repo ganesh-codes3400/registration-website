@@ -3,6 +3,7 @@ import NavbarPage from "../NavbarPage";
 import Footer from "../Footer";
 import AOS from "aos";
 import "aos/dist/aos.css";
+import SEO from '../SEO'
 import { 
   FaWhatsapp, 
   FaCheckCircle, 
@@ -64,6 +65,12 @@ export default function ShopEstablishment() {
 
   return (
     <>
+     <SEO
+  title="Shop and Establishment Registration in India"
+  description="Get Shop and Establishment Registration in India with complete assistance for documentation, application filing and business compliance."
+  canonical="https://www.registration-s.com/shop-establishment-registration"
+  keywords="Shop and Establishment Registration, Shop Act Registration, Shop Establishment License, Shop Act Registration India, Business Registration"
+/>
       <NavbarPage />
       
       {/* ================= HERO SECTION ================= */}

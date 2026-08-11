@@ -7,7 +7,7 @@ import businessImage2 from './assets/businessGrowth.png'
 import businessImage3 from './assets/businessStrategy.png'
 import { FaPhoneAlt, FaEnvelope, FaMapMarkerAlt } from "react-icons/fa";
 import Footer from "./Footer";
-
+import SEO from './SEO'
 export default function RegistrationHomePage() {
 
   useEffect(() => {
@@ -20,6 +20,12 @@ export default function RegistrationHomePage() {
 
   return (
     <div className="min-h-screen bg-[#f8fafc]">
+      <SEO
+  title="Business Registration & Compliance Services in India"
+  description="Registrations provides professional business registration, certification and compliance services across India, including Company Registration, GST, MSME, IEC, FSSAI, Trademark and ISO Certification."
+  canonical="https://www.registration-s.com/"
+  keywords="Business Registration India, Company Registration, GST Registration, MSME Registration, IEC Registration, FSSAI Registration, Trademark Registration, ISO Certification"
+/>
       <NavbarPage />
       
       {/* ================= HERO SECTION ================= */}

@@ -14,7 +14,7 @@ import {
   
   FaSyncAlt,
 } from "react-icons/fa";
-
+import SEO from '../SEO'
 export default function PrivacyPolicyPage() {
   useEffect(() => {
     AOS.init({ duration: 1000, once: true, offset: 100 });
@@ -22,6 +22,12 @@ export default function PrivacyPolicyPage() {
 
   return (
     <div className="min-h-screen bg-white">
+       <SEO
+  title="Privacy Policy | Registrations"
+  description="Read the Privacy Policy of Registrations to understand how we collect, use, protect and manage your personal information."
+  canonical="https://www.registration-s.com/privacy-policy"
+  keywords="Privacy Policy, Registrations Privacy Policy, Data Privacy, Personal Information Policy"
+/>
       <NavbarPage />
 
       {/* ================= HERO SECTION ==== */}

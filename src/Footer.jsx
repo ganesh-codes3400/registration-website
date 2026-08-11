@@ -237,7 +237,8 @@ export default function Footer() {
         text-white
         font-bold
         text-sm
-        py-2.5
+        py-3
+        px-4
         rounded-xl
 
         shadow-[0_8px_30px_rgba(192,0,0,0.45)]
@@ -249,7 +250,7 @@ export default function Footer() {
       "
     >
       <FaPhoneAlt className="text-base" />
-      <span className="text-xs">+91 9948471711</span>
+      <span className="text-[12px]">+91 9948471711</span>
     </a>
 
     {/* WhatsApp Button */}
@@ -265,7 +266,8 @@ export default function Footer() {
         text-white
         font-bold
         text-base
-        py-2.5
+        py-3
+        px-4
         rounded-xl
 
         shadow-[0_8px_30px_rgba(37,211,102,0.45)]
@@ -277,7 +279,7 @@ export default function Footer() {
       "
     >
       <FaWhatsapp className="text-base" />
-      <span className="text-xs">CHAT ON WHATSAPP</span>
+      <span className="text-[12px]">CHAT ON WHATSAPP</span>
     </a>
 
   </div>

@@ -5,9 +5,6 @@ import AOS from "aos";
 import "aos/dist/aos.css";
 import { FaWhatsapp, FaCheckCircle, FaArrowRight } from "react-icons/fa";
 import {
-  
-
-  
   ArrowRight,
   // Star,
  
@@ -16,7 +13,7 @@ import {
 // Replace with your actual image path
 import gstImage from "../assets/gst.png"; // or use a public URL
 import gstImageRegistration from "../assets/gst-registration.png"
-
+import SEO from "../SEO";
 
 function Eyebrow({ children }) {
   return (
@@ -76,6 +73,13 @@ export default function GST() {
 
   return (
     <>
+
+    <SEO
+        title="GST Registration in India"
+        description="Get GST Registration in India with complete assistance for documentation, application filing and compliance. Start your GST registration process today."
+        canonical="https://www.registration-s.com/gst-registration"
+        keywords="GST Registration, GST Registration India, Online GST Registration, GST Registration Services"
+      />
       <NavbarPage />
       
       {/* ================= HERO / BANNER SECTION ================= */}

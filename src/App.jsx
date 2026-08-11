@@ -1,6 +1,6 @@
 import { BrowserRouter , Routes, Route} from "react-router-dom";
 import RegistrationHomePage from "./RegistrationHomePage";
-import PrivateLimitedCompany from "./RegistrationPages/PrivateLimitedCompany "
+import CompanyRegistartion from "./RegistrationPages/CompanyRegistartion"
 import LLP from "./RegistrationPages/LLP";
 import GST from "./RegistrationPages/GST";
  import OnePersonCompany from './RegistrationPages/OnePersonCompany';
@@ -18,17 +18,18 @@ import ScrollToTop from "./ScrollToTop";
 import TermsAndConditionsPage from "./RegistrationPages/TermesAndConditionsPage";
 import PrivacyPolicyPage from './RegistrationPages/PrivacyPolicyPage'
 import Section8Company from "./RegistrationPages/Section8companypage";
+import PrivateLimitedCompany from "./RegistrationPages/PrivateLimitedCompany";
 export default function App() {
   return (
      <BrowserRouter>
        <ScrollToTop />
-        {/* <ScrollRestoration getKey={(location) => location.pathname} /> */}
+       
       <Routes>
-        {/* Home Page */}
+  
         <Route path="/" element={<RegistrationHomePage />} />
 
-        {/* ================= REGISTRATION ROUTES ================= */}
-        <Route path="/registration/private-limited-company" element={<PrivateLimitedCompany />} />
+        <Route path='/registration/private-limited-company' element={<PrivateLimitedCompany/>} />
+        <Route path="/registration/company-registration" element={<CompanyRegistartion />} />
         <Route path="/registration/llp" element={<LLP />} />
         <Route path="/registration/one-person-company" element={<OnePersonCompany />} />
         <Route path="/registration/partnership-firm" element={<PartnershipFirm />} />
@@ -44,7 +45,7 @@ export default function App() {
         <Route path='/terms-conditions' element={<TermsAndConditionsPage/>}/>
         <Route path="/privacy-policy" element={<PrivacyPolicyPage/>} />
         <Route path='/registration/section-8-company' element={<Section8Company/>}/>
-        {/* ================= CERTIFICATION ROUTES ================= */}
+        
         <Route path="/certification/iso" element={<ISOCertification />} />
       </Routes>
     </BrowserRouter>

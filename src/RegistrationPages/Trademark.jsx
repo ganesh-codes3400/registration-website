@@ -3,6 +3,7 @@ import NavbarPage from "../NavbarPage";
 import Footer from "../Footer";
 import AOS from "aos";
 import "aos/dist/aos.css";
+import SEO from '../SEO'
 import { 
   FaWhatsapp, 
   FaCheckCircle, 
@@ -65,6 +66,12 @@ export default function Trademark() {
 
   return (
     <>
+    <SEO
+  title="Trademark Registration in India"
+  description="Protect your brand with Trademark Registration in India. Get complete assistance with trademark search, application filing and registration."
+  canonical="https://www.registration-s.com/trademark-registration"
+  keywords="Trademark Registration, Trademark Registration India, Online Trademark Registration, Trademark Application, Brand Registration"
+/>
       <NavbarPage />
       
       {/* ================= HERO SECTION ================= */}

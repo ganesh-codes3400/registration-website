@@ -13,7 +13,8 @@ export default function NavbarPage() {
   const [mobileMenu, setMobileMenu] = useState(false);
 
   const registrations = [
-    { text: "Private Limited Company Registration", path: "/registration/private-limited-company" },
+    { text: "Company Registration", path: "/registration/company-registration" },
+    { text: "Private Limited Company", path: "/registration/private-limited-company"},
     { text: "LLP Registration", path: "/registration/llp" },
     { text: "One Person Company Registration", path: "/registration/one-person-company" },
     { text: "Partnership Firm Registration", path: "/registration/partnership-firm" },

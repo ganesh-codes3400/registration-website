@@ -2,6 +2,7 @@ import { useEffect } from "react";
 import NavbarPage from "../NavbarPage";
 import Footer from "../Footer";
 import AOS from "aos";
+import SEO from '../SEO'
 import "aos/dist/aos.css";
 import { 
   FaWhatsapp, 
@@ -82,6 +83,12 @@ export default function FSSAI() {
 
   return (
     <>
+      <SEO
+  title="FSSAI Registration in India"
+  description="Get FSSAI Registration in India with complete assistance for food license documentation, application filing and regulatory compliance."
+  canonical="https://www.registration-s.com/fssai-registration"
+  keywords="FSSAI Registration, FSSAI Registration India, FSSAI License, Food License Registration, Online FSSAI Registration"
+/>
       <NavbarPage />
       
       {/* ================= HERO SECTION ================= */}

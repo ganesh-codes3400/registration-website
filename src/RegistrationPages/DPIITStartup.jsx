@@ -19,7 +19,7 @@ import {
   // FaStar
 } from "react-icons/fa";
 import {  PopularServicesSection } from "../PresenceAndServices";
-
+import SEO from '../SEO'
 // Replace with your actual image path
 import startupImage from "../assets/DPIITStartup.png"; 
 
@@ -77,6 +77,12 @@ export default function DPIITStartup() {
 
   return (
     <>
+      <SEO
+  title="DPIIT Startup Registration in India"
+  description="Get DPIIT Startup Registration in India with assistance for startup recognition, documentation, application filing and government benefits."
+  canonical="https://www.registration-s.com/dpiit-startup-registration"
+  keywords="DPIIT Startup Registration, DPIIT Recognition, Startup India Registration, Startup Recognition, DPIIT Certificate"
+/>
       <NavbarPage />
       
       {/* ================= HERO SECTION ================= */}

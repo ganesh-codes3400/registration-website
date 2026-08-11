@@ -3,6 +3,7 @@ import NavbarPage from "../NavbarPage";
 import Footer from "../Footer";
 import AOS from "aos";
 import "aos/dist/aos.css";
+import SEO from '../SEO'
 import { 
   FaWhatsapp, 
   FaCheckCircle, 
@@ -76,6 +77,12 @@ export default function Section8Company() {
 
   return (
     <>
+    <SEO
+  title="Section 8 Company Registration in India"
+  description="Register a Section 8 Company in India with complete assistance for documentation, incorporation, MCA filing and legal compliance."
+  canonical="https://www.registration-s.com/section-8-company-registration"
+  keywords="Section 8 Company Registration, Section 8 Company India, NGO Registration, Section 8 NGO Registration, Non Profit Company Registration"
+/>
       <NavbarPage />
       
       {/* ================= HERO / BANNER SECTION ================= */}

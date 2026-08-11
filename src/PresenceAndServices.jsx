@@ -1,9 +1,6 @@
 import { useState, useEffect, useMemo } from "react";
 import { Search, ArrowRight } from "lucide-react";
 import {Link} from 'react-router-dom'
-/* ------------------------------------------------------------------------ */
-/*  Shared defaults — reuse across pages, or pass your own via props        */
-/* ------------------------------------------------------------------------ */
 
  const DEFAULT_STATES = [
   "Andhra Pradesh", "Arunachal Pradesh", "Assam", "Bihar", "Chandigarh", "Chhattisgarh",
@@ -26,8 +23,10 @@ import {Link} from 'react-router-dom'
   "Thiruvananthapuram", "Kozhikode",
 ].map((name) => ({ name, slug: name.toLowerCase().replace(/\s+/g, "-") }));
 
+
 const DEFAULT_SERVICES = [
- { label: "Private Limited Company Registration", path: "/registration/private-limited-company" },
+  { label: "Company Registration", path: "/registration/company-registration" },
+  { label: "Private Limited Company", path: "/registration/private-limited-company"},
   { label: "LLP Registration", path: "/registration/llp" },
   { label: "One Person Company Registration", path: "/registration/one-person-company" },
   { label: "Partnership Firm Registration", path: "/registration/partnership-firm" },
@@ -42,10 +41,7 @@ const DEFAULT_SERVICES = [
   { label: "Trade License Registration", path: "/registration/trade-license" },
 ];
 
-/* ------------------------------------------------------------------------ */
-/*  Shared styles — self-contained so the component works on any page       */
-/*  without relying on that page's own <style> block.                       */
-/* ------------------------------------------------------------------------ */
+
 
 function PresenceStyles() {
   return (
@@ -63,9 +59,7 @@ function PresenceStyles() {
   );
 }
 
-/* ------------------------------------------------------------------------ */
-/*  Eyebrow + Chip — shared building blocks                                 */
-/* ------------------------------------------------------------------------ */
+
 
 export function Eyebrow({ children }) {
   return (

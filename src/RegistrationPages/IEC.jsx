@@ -2,6 +2,7 @@ import  { useEffect } from "react";
 import NavbarPage from "../NavbarPage";
 import Footer from "../Footer";
 import AOS from "aos";
+import SEO from '../SEO'
 import "aos/dist/aos.css";
 import { FaWhatsapp,  FaArrowRight, FaExclamationTriangle } from "react-icons/fa";
 import { PopularServicesSection } from "../PresenceAndServices";
@@ -16,6 +17,12 @@ export default function IEC() {
 
   return (
     <>
+    <SEO
+  title="IEC Registration in India"
+  description="Get Import Export Code registration in India with complete assistance for documentation, application filing and IEC certification for your business."
+  canonical="https://www.registration-s.com/iec-registration"
+  keywords="IEC Registration, IEC Registration India, Import Export Code, IEC Certificate, Online IEC Registration, Import Export Code Registration"
+/>
       <NavbarPage />
       
   <section className="relative overflow-hidden bg-gradient-to-br from-[#f8f5ff] via-white to-[#fff5f0] py-12 md:py-18">

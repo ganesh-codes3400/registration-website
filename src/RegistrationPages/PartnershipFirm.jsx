@@ -3,6 +3,7 @@ import NavbarPage from "../NavbarPage";
 import Footer from "../Footer";
 import AOS from "aos";
 import "aos/dist/aos.css";
+import SEO from "../SEO";
 import { FaWhatsapp, FaCheckCircle, FaArrowRight } from "react-icons/fa";
 
 // Replace with your actual image path
@@ -16,6 +17,12 @@ export default function PartnershipFirm() {
 
   return (
     <>
+    <SEO
+  title="Partnership Firm Registration in India"
+  description="Register your Partnership Firm in India with professional assistance for documentation, registration, agreement preparation and compliance."
+  canonical="https://www.registration-s.com/partnership-firm-registration"
+  keywords="Partnership Firm Registration, Partnership Registration India, Online Partnership Registration, Partnership Firm India, Partnership Deed"
+/>
       <NavbarPage />
       
       {/* ================= HERO / BANNER SECTION ================= */}

@@ -3,6 +3,7 @@ import NavbarPage from "../NavbarPage";
 import Footer from "../Footer";
 import AOS from "aos";
 import "aos/dist/aos.css";
+import SEO from "../SEO";
 import { 
   FaWhatsapp, 
   FaCheckCircle, 
@@ -78,6 +79,12 @@ export default function OnePersonCompany() {
 
   return (
     <>
+    <SEO
+  title="One Person Company Registration in India"
+  description="Get One Person Company Registration in India with complete assistance for documentation, incorporation, MCA filing and statutory compliance."
+  canonical="https://www.registration-s.com/one-person-company-registration"
+  keywords="One Person Company Registration, OPC Registration, OPC Registration India, One Person Company India, Online OPC Registration"
+/>
       <NavbarPage />
       
       {/* ================= HERO / BANNER SECTION ================= */}

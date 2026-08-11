@@ -17,7 +17,7 @@ import {
   FaExclamationTriangle
 } from "react-icons/fa";
 import {PopularServicesSection } from "../PresenceAndServices";
-
+import SEO from '../SEO'
 // Replace with your actual image path
 import isoImage from "../assets/isocertificate.png"; 
 
@@ -76,6 +76,12 @@ export default function ISOCertification() {
 
   return (
     <>
+     <SEO
+  title="ISO Certification in India"
+  description="Get ISO Certification in India with professional assistance for documentation, certification process and compliance requirements for your business."
+  canonical="https://www.registration-s.com/iso-certification"
+  keywords="ISO Certification, ISO Certification India, ISO Certificate, Online ISO Certification, ISO Certification Services"
+/>
       <NavbarPage />
       
       {/* ================= HERO SECTION ================= */}

@@ -8,6 +8,7 @@ import {  PopularServicesSection } from "../PresenceAndServices";
 // Replace with your actual image path
 import labourImage from "../assets/labourImage.png";
 import labourImage1 from "../assets/labourImage1.png"
+import SEO from '../SEO'
 export default function LLP() {
   useEffect(() => {
     AOS.init({ duration: 1000, once: true, offset: 100 });
@@ -15,6 +16,12 @@ export default function LLP() {
 
   return (
     <>
+    <SEO
+  title="LLP Registration in India"
+  description="Register your Limited Liability Partnership in India with complete assistance for documentation, LLP incorporation, MCA filing and compliance."
+  canonical="https://www.registration-s.com/llp-registration"
+  keywords="LLP Registration, LLP Registration India, Online LLP Registration, Limited Liability Partnership Registration, LLP Incorporation"
+/>
       <NavbarPage />
       
       {/* ================= HERO / BANNER SECTION ================= */}
@@ -33,7 +40,7 @@ export default function LLP() {
         <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 leading-tight mb-6">
           Labour License <br />
           <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#392c7d] to-[#ff875a]">
-            Registration in India
+            Registration 
           </span>
         </h1>
         <p className="text-lg text-gray-600 leading-relaxed mb-8">

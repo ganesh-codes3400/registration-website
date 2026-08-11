@@ -11,7 +11,7 @@ import companyImage from "../assets/RegiHomeSection.png";
 import {Link} from 'react-router-dom'
 import { ArrowRight } from "lucide-react";
 // Helper component for the "View More" internal link
-
+import SEO from '../SEO'
 
 const ViewMoreLink = ({ to }) => (
   <Link 
@@ -23,7 +23,7 @@ const ViewMoreLink = ({ to }) => (
   </Link>
 );
 
-export default function PrivateLimitedCompany() {
+export default function CompanyRegistartion() {
   useEffect(() => {
     AOS.init({ duration: 1000, once: true, offset: 100 });
   }, []);
@@ -138,6 +138,13 @@ export default function PrivateLimitedCompany() {
 
   return (
     <>
+
+    <SEO
+  title="Company Registration in India"
+  description="Register your company in India with complete assistance for documentation, incorporation, MCA filing and compliance. Start your company registration process today."
+  canonical="https://www.registration-s.com/company-registration"
+  keywords="Company Registration, Company Registration India, Online Company Registration, Company Incorporation, MCA Company Registration"
+/>
       <NavbarPage />
       
       {/* ================= HERO / BANNER SECTION ================= */}
@@ -326,12 +333,13 @@ export default function PrivateLimitedCompany() {
         </div>
 
         <h3 className="mt-6 text-xl font-semibold text-slate-900">
-          Company Registration
+          Private Limited Company Registration
         </h3>
 
         <p className="mt-3 text-slate-600 text-sm leading-7">
-          Register your Private Limited, LLP, OPC or Partnership firm with
-          complete legal assistance.
+         Start your business with a Private Limited Company registration,
+  supported by expert documentation, MCA filing, and complete
+  incorporation assistance.
         </p>
 
         <Link 
@@ -353,8 +361,9 @@ export default function PrivateLimitedCompany() {
         </h3>
 
         <p className="mt-3 text-slate-600 text-sm leading-7">
-          Get your GST registration completed quickly and stay compliant with
-          tax regulations.
+           Get your GST registration completed quickly and stay compliant with
+  tax regulations. Simplify your business operations with proper GST
+  documentation and expert registration support.
         </p>
 
         <Link 
@@ -376,8 +385,9 @@ export default function PrivateLimitedCompany() {
         </h3>
 
         <p className="mt-3 text-slate-600 text-sm leading-7">
-          Obtain your Import Export Code and expand your business to
-          international markets.
+       Obtain your Import Export Code and expand your business to
+  international markets. Get expert assistance with documentation,
+  application filing, and a smooth IEC registration process.
         </p>
 
                 <Link 
@@ -400,7 +410,8 @@ export default function PrivateLimitedCompany() {
 
         <p className="mt-3 text-slate-600 text-sm leading-7">
           Secure your brand identity by registering your trademark with expert
-          legal support.
+  legal support. Get assistance with trademark search, application filing,
+  documentation, and the registration process.
         </p>
 
            <Link 

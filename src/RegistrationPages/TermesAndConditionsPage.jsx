@@ -15,7 +15,7 @@ import {
   FaShieldAlt,
   FaCheckCircle
 } from "react-icons/fa";
-
+import SEO from '../SEO'
 
 const BulletItem = ({ text }) => (
   <li className="flex items-start gap-3">
@@ -31,6 +31,12 @@ export default function TermsAndConditionsPage() {
 
   return (
     <div className="min-h-screen bg-white">
+       <SEO
+  title="Terms and Conditions | Registrations"
+  description="Read the Terms and Conditions governing the use of Registrations services, website, applications and business registration services."
+  canonical="https://www.registration-s.com/terms-and-conditions"
+  keywords="Terms and Conditions, Registrations Terms, Terms of Service, Website Terms and Conditions"
+/>
       <NavbarPage />
 
       {/* ================= HERO SECTION ================= */}

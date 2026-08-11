@@ -2,6 +2,7 @@ import { useEffect } from "react";
 import NavbarPage from "../NavbarPage";
 import Footer from "../Footer";
 import AOS from "aos";
+import SEO from '../SEO'
 import "aos/dist/aos.css";
 import { 
   FaWhatsapp, 
@@ -81,6 +82,12 @@ export default function TradeLicense() {
 
   return (
     <>
+     <SEO
+  title="Trade License Registration in India"
+  description="Get Trade License Registration in India with complete assistance for documentation, application filing and local business licensing requirements."
+  canonical="https://www.registration-s.com/trade-license"
+  keywords="Trade License, Trade License Registration, Trade License India, Online Trade License, Business License Registration"
+/>
       <NavbarPage />
       
       {/* ================= HERO SECTION ================= */}

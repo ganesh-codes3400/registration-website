@@ -3,6 +3,7 @@ import NavbarPage from "../NavbarPage";
 import Footer from "../Footer";
 import AOS from "aos";
 import "aos/dist/aos.css";
+import SEO from '../SEO'
 import { FaWhatsapp, FaStar, FaBriefcase, FaHandHoldingHeart, FaRocket } from "react-icons/fa";
 
 import {  PopularServicesSection } from "../PresenceAndServices";
@@ -27,6 +28,12 @@ export default function SoleProprietorship() {
 
   return (
     <>
+    <SEO
+  title="Sole Proprietorship Registration in India"
+  description="Start your Sole Proprietorship business in India with complete assistance for registration, documentation, licenses and business compliance."
+  canonical="https://www.registration-s.com/sole-proprietorship-registration"
+  keywords="Sole Proprietorship Registration, Proprietorship Registration India, Sole Proprietorship India, Proprietorship Firm Registration, Online Proprietorship Registration"
+/>
       <NavbarPage />
       
       {/* ================= HERO SECTION ================= */}
