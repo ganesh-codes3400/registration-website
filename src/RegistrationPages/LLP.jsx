@@ -3,7 +3,7 @@ import NavbarPage from "../NavbarPage";
 import Footer from "../Footer";
 import AOS from "aos";
 import "aos/dist/aos.css";
-import { FaWhatsapp, FaArrowRight, FaExclamationTriangle,FaQuoteLeft } from "react-icons/fa";
+import { FaWhatsapp, FaArrowRight, FaExclamationTriangle } from "react-icons/fa";
 import {  PopularServicesSection } from "../PresenceAndServices";
 // Replace with your actual image path
 import labourImage from "../assets/labourImage.png";
@@ -44,7 +44,7 @@ export default function LLP() {
         </p>
        <div className="flex flex-col sm:flex-row gap-4 mt-8 justify-center" >
           <a 
-            href="https://wa.me/918686748383?text=I%20am%20interested%20in%20Labour%20License%20Registration" 
+            href="https://wa.me/919948471711?text=I%20am%20interested%20in%20Labour%20License%20Registration" 
             target="_blank" 
             rel="noopener noreferrer" 
             className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-[#392c7d] text-white rounded-xl hover:bg-[#2a1f63] transition-all duration-300 shadow-lg shadow-[#392c7d]/30"
@@ -75,7 +75,7 @@ export default function LLP() {
               Labour License Registration
             </h2>
             <div className="w-24 h-1 mx-auto rounded-full bg-gradient-to-r from-[#392c7d] to-[#ff875a]"></div>
-            <p className="text-gray-600 mt-4 max-w-2xl mx-auto !ml-[180px]">
+            <p className="text-gray-600 mt-4  max-w-4xl mx-auto px-4">
               Labour License Registration is mandatory for contractors or establishments employing 
               more than a specific number of workers, varying by state, under the Contract Labour 
               (Regulation and Abolition) Act, 1970.
@@ -261,10 +261,10 @@ export default function LLP() {
           <PopularServicesSection eyebrow="Beyond Labour Licence Company" />
 
       {/* ================= TESTIMONIALS SECTION ================= */}
-<section className="py-20 md:py-28 bg-white">
+{/* <section className="py-20 md:py-28 bg-white">
   <div className="container mx-auto px-4 sm:px-6 lg:px-8">
     
-    {/* Section Header */}
+  
     <div 
       className="text-center max-w-3xl mx-auto mb-16"
       data-aos="fade-up"
@@ -277,24 +277,24 @@ export default function LLP() {
         What Our Clients Say
       </h2>
       <div className="w-20 h-1 mx-auto rounded-full bg-gradient-to-r from-[#392c7d] to-[#ff875a]"></div>
-      <p className="text-gray-600 mt-4 text-lg max-w-xl mx-auto !ml-[140px]">
+      <p className="text-gray-600 mt-4 text-lg max-w-3xl mx-auto px-4 leading-relaxed">
         Real feedback from real businesses who trusted us with their registrations.
       </p>
     </div>
 
-    {/* Testimonial Grid */}
+   
     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
       
-      {/* Card 1 */}
+     
       <div 
         className="group bg-white rounded-2xl p-8 border border-gray-100 shadow-sm hover:shadow-2xl hover:shadow-[#392c7d]/10 transition-all duration-300 hover:-translate-y-2 relative overflow-hidden"
         data-aos="fade-up"
         data-aos-delay="200"
       >
-        {/* Background Decoration */}
+     
         <div className="absolute top-0 right-0 -mr-12 -mt-12 w-32 h-32 rounded-full bg-[#392c7d]/5 transition-all duration-300 group-hover:scale-150"></div>
         
-        {/* Quote Icon */}
+       
         <div className="relative z-10 mb-6">
           <FaQuoteLeft className="text-4xl text-[#392c7d]/20 group-hover:text-[#392c7d]/30 transition-colors duration-300" />
         </div>
@@ -318,7 +318,7 @@ export default function LLP() {
         </div>
       </div>
 
-      {/* Card 2 */}
+    
       <div 
         className="group bg-white rounded-2xl p-8 border border-gray-100 shadow-sm hover:shadow-2xl hover:shadow-[#392c7d]/10 transition-all duration-300 hover:-translate-y-2 relative overflow-hidden"
         data-aos="fade-up"
@@ -349,7 +349,7 @@ export default function LLP() {
         </div>
       </div>
 
-      {/* Card 3 */}
+      
       <div 
         className="group bg-white rounded-2xl p-8 border border-gray-100 shadow-sm hover:shadow-2xl hover:shadow-[#392c7d]/10 transition-all duration-300 hover:-translate-y-2 relative overflow-hidden"
         data-aos="fade-up"
@@ -382,7 +382,7 @@ export default function LLP() {
 
     </div>
   </div>
-</section>
+</section> */}
 
       <Footer />
     </>

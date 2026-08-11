@@ -11,8 +11,7 @@ import {
   FaShieldAlt, 
   FaGavel,
   FaBuilding,
-  FaStar,
-  FaQuoteLeft
+
 } from "react-icons/fa";
 import {  PopularServicesSection } from "../PresenceAndServices";
 
@@ -110,7 +109,7 @@ export default function TradeLicense() {
               </p>
               <div className="flex flex-col sm:flex-row gap-4 mt-8 justify-center" >
                 <a 
-                  href="https://wa.me/918686748383?text=I%20am%20interested%20in%20Trade%20License%20Registration" 
+                  href="https://wa.me/919948471711?text=I%20am%20interested%20in%20Trade%20License%20Registration" 
                   target="_blank" 
                   rel="noopener noreferrer" 
                   className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-[#392c7d] text-white rounded-xl hover:bg-[#2a1f63] transition-all duration-300 shadow-lg"
@@ -354,7 +353,7 @@ export default function TradeLicense() {
 
         {/* WhatsApp */}
         <a
-          href="https://wa.me/918686748383?text=I%20am%20interested%20in%20Trade%20License%20Registration"
+          href="https://wa.me/919948471711?text=I%20am%20interested%20in%20Trade%20License%20Registration"
           target="_blank"
           rel="noopener noreferrer"
           className="group inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-[#25D366] text-white font-semibold shadow-xl shadow-black/10 hover:bg-[#128C7E] hover:-translate-y-1 transition-all duration-300"
@@ -374,7 +373,7 @@ export default function TradeLicense() {
 
         {/* Call */}
         <a
-          href="tel:+918686748383"
+          href="tel:+919948471711"
           className="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-white text-[#392c7d] font-semibold shadow-xl hover:bg-gray-100 hover:-translate-y-1 transition-all duration-300"
         >
           <span className="text-xl">
@@ -404,150 +403,7 @@ export default function TradeLicense() {
 
       
       <PopularServicesSection eyebrow="Beyond Trade Licence" />
-{/* ================= TESTIMONIALS SECTION ================= */}
-<section className="py-16 md:py-24 bg-white relative overflow-hidden">
-  
-  {/* Premium Background Decor */}
-  <div className="absolute top-0 left-0 -ml-20 -mt-20 h-64 w-64 rounded-full bg-[#392c7d]/5 blur-3xl pointer-events-none"></div>
-  <div className="absolute bottom-0 right-0 -mr-20 -mb-20 h-64 w-64 rounded-full bg-[#ff875a]/5 blur-3xl pointer-events-none"></div>
 
-  <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-    
-    {/* Section Header */}
-    <div 
-      className="text-center max-w-3xl mx-auto mb-14"
-      data-aos="fade-up"
-      data-aos-delay="100"
-    >
-      <span className="inline-block px-4 py-1.5 rounded-full bg-[#392c7d]/10 text-[#392c7d] text-xs font-semibold uppercase tracking-wider mb-4">
-        Local Trade Stories
-      </span>
-      <h2 className="text-3xl sm:text-4xl font-bold mb-4 text-transparent bg-clip-text bg-gradient-to-r from-[#392c7d] to-[#ff6b35]">
-        Trusted by Local Businesses
-      </h2>
-      <div className="w-24 h-1 mx-auto rounded-full bg-gradient-to-r from-[#392c7d] to-[#ff875a]"></div>
-      <p className="text-gray-600 mt-4 text-lg max-w-2xl mx-auto">
-        Real experiences from businesses that secured their Trade License with our help.
-      </p>
-    </div>
-
-    {/* Testimonial Cards Grid */}
-    <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-      
-      {/* Card 1: Retail Shop Owner */}
-      <div 
-        className="group bg-white p-8 rounded-2xl border border-gray-100 shadow-lg hover:shadow-2xl hover:shadow-[#392c7d]/10 transition-all duration-300 hover:-translate-y-2 relative overflow-hidden"
-        data-aos="fade-up"
-        data-aos-delay="200"
-      >
-        <div className="absolute top-0 right-0 -mr-12 -mt-12 w-32 h-32 rounded-full bg-[#392c7d]/5 transition-all duration-300 group-hover:scale-150"></div>
-        
-        <div className="relative z-10 flex items-center gap-1 mb-4">
-          {[...Array(5)].map((_, i) => (
-            <FaStar key={i} className="text-[#ff875a] text-sm" />
-          ))}
-        </div>
-
-        <div className="relative z-10 mb-4">
-          <FaQuoteLeft className="text-3xl text-[#392c7d]/10 group-hover:text-[#392c7d]/20 transition-colors duration-300" />
-        </div>
-
-        <div className="relative z-10">
-          <p className="text-gray-600 leading-relaxed text-sm italic mb-6">
-            "I was worried about getting fined by the municipal corporation for running my shop without a license. Zero Corporates handled everything—from the site plan to the application filing. I got my Trade License in less than 10 days!"
-          </p>
-          
-          <div className="flex items-center gap-4 pt-4 border-t border-gray-100">
-            <img 
-              src="https://i.pravatar.cc/150?img=27" 
-              alt="Client" 
-              className="w-12 h-12 rounded-full object-cover border-2 border-[#392c7d]/20 group-hover:border-[#392c7d] transition-colors duration-300" 
-            />
-            <div>
-              <h4 className="font-bold text-gray-900 text-sm">Ruby</h4>
-              <p className="text-xs text-gray-500">Owner, Gupta General Store</p>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      {/* Card 2: Restaurant Owner */}
-      <div 
-        className="group bg-white p-8 rounded-2xl border border-gray-100 shadow-lg hover:shadow-2xl hover:shadow-[#392c7d]/10 transition-all duration-300 hover:-translate-y-2 relative overflow-hidden"
-        data-aos="fade-up"
-        data-aos-delay="300"
-      >
-        <div className="absolute top-0 right-0 -mr-12 -mt-12 w-32 h-32 rounded-full bg-[#392c7d]/5 transition-all duration-300 group-hover:scale-150"></div>
-        
-        <div className="relative z-10 flex items-center gap-1 mb-4">
-          {[...Array(5)].map((_, i) => (
-            <FaStar key={i} className="text-[#ff875a] text-sm" />
-          ))}
-        </div>
-
-        <div className="relative z-10 mb-4">
-          <FaQuoteLeft className="text-3xl text-[#392c7d]/10 group-hover:text-[#392c7d]/20 transition-colors duration-300" />
-        </div>
-
-        <div className="relative z-10">
-          <p className="text-gray-600 leading-relaxed text-sm italic mb-6">
-            "Opening a restaurant required multiple licenses, and the Trade License was the most important one. Their team guided us through the process seamlessly and even assisted with the municipal inspection visit. Couldn't have done it without them!"
-          </p>
-          
-          <div className="flex items-center gap-4 pt-4 border-t border-gray-100">
-            <img 
-              src="https://i.pravatar.cc/150?img=38" 
-              alt="Client" 
-              className="w-12 h-12 rounded-full object-cover border-2 border-[#392c7d]/20 group-hover:border-[#392c7d] transition-colors duration-300" 
-            />
-            <div>
-              <h4 className="font-bold text-gray-900 text-sm">Stanley</h4>
-              <p className="text-xs text-gray-500">Owner, Spice Garden Restaurant</p>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      {/* Card 3: Small Commercial Business */}
-      <div 
-        className="group bg-white p-8 rounded-2xl border border-gray-100 shadow-lg hover:shadow-2xl hover:shadow-[#392c7d]/10 transition-all duration-300 hover:-translate-y-2 relative overflow-hidden"
-        data-aos="fade-up"
-        data-aos-delay="400"
-      >
-        <div className="absolute top-0 right-0 -mr-12 -mt-12 w-32 h-32 rounded-full bg-[#392c7d]/5 transition-all duration-300 group-hover:scale-150"></div>
-        
-        <div className="relative z-10 flex items-center gap-1 mb-4">
-          {[...Array(5)].map((_, i) => (
-            <FaStar key={i} className="text-[#ff875a] text-sm" />
-          ))}
-        </div>
-
-        <div className="relative z-10 mb-4">
-          <FaQuoteLeft className="text-3xl text-[#392c7d]/10 group-hover:text-[#392c7d]/20 transition-colors duration-300" />
-        </div>
-
-        <div className="relative z-10">
-          <p className="text-gray-600 leading-relaxed text-sm italic mb-6">
-            "We run a small commercial office and the municipal authorities kept sending us notices. Zero Corporates stepped in, verified all our documentation, and got our Trade License approved. Now we are fully compliant!"
-          </p>
-          
-          <div className="flex items-center gap-4 pt-4 border-t border-gray-100">
-            <img 
-              src="https://i.pravatar.cc/150?img=31" 
-              alt="Client" 
-              className="w-12 h-12 rounded-full object-cover border-2 border-[#392c7d]/20 group-hover:border-[#392c7d] transition-colors duration-300" 
-            />
-            <div>
-              <h4 className="font-bold text-gray-900 text-sm">Reena Sharma</h4>
-              <p className="text-xs text-gray-500">Partner, TechSpace Solutions</p>
-            </div>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
       <Footer />
     </>
   );

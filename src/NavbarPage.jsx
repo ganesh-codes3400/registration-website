@@ -48,23 +48,24 @@ export default function NavbarPage() {
 
   return (
     <header className="sticky top-0 z-50 bg-white shadow-md">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      {/* Outer container */}
+      <div className="w-full px-4 sm:px-6 lg:max-w-7xl lg:mx-auto">
 
-        <div className="flex items-center justify-between h-20">
+        <div className="flex items-center justify-between h-16 sm:h-15">
 
           {/* Logo - Fixed on the left */}
-          <div className="flex-shrink-0 mr-8"> {/* Added mr-8 for consistent logo spacing */}
+          <div className="flex-shrink-0">
             <Link to="/">
               <img
                 src={logo}
                 alt="Logo"
-                className="h-14 object-contain"
+                className="h-8 sm:h-10 w-auto object-contain"
               />
             </Link>
           </div>
 
-          {/* Desktop Menu - Clustered naturally */}
-          <nav className="hidden lg:flex items-center gap-6 !ml-[75px]">
+          {/* Desktop Menu - PERFECTLY CENTERED */}
+          <nav className="hidden lg:flex items-center justify-center flex-1 gap-8">
 
             {/* Home */}
             <Link
@@ -120,21 +121,21 @@ export default function NavbarPage() {
 
           </nav>
 
-          {/* Call Button - Pushed firmly to the right edge */}
+          {/* Call Button - Flushed to the right edge */}
           <a
             href="tel:+919948471711"
             className="hidden lg:flex items-center gap-2 bg-transparent 
             text-gray-700 border-[1.5px] border-[#B70000] px-4 py-2 rounded-full
-             hover:bg-[#B70000] hover:text-white transition duration-300 ml-auto !mr-[90px]"
+             hover:bg-[#B70000] hover:text-white transition duration-300 ml-auto"
           >
             <FaPhoneAlt className="text-sm" />
             <span className="text-sm font-medium">+91 99484 71711</span>
           </a>
 
-          {/* Mobile Button */}
+          {/* Mobile Button - Now visible on all mobile sizes */}
           <button
             onClick={() => setMobileMenu(!mobileMenu)}
-            className="lg:hidden text-2xl text-gray-700"
+            className="lg:hidden text-xl sm:text-2xl text-gray-700 ml-auto"
           >
             {mobileMenu ? <FaTimes /> : <FaBars />}
           </button>
@@ -145,7 +146,7 @@ export default function NavbarPage() {
         {/* ===== MOBILE MENU ===== */}
         {mobileMenu && (
           <div className="lg:hidden py-6 border-t border-gray-200 bg-white">
-            <div className="flex flex-col items-center gap-4"> {/* ✅ Added items-center */}
+            <div className="flex flex-col items-center gap-4">
 
               {/* Home - Centered */}
               <Link
@@ -163,15 +164,14 @@ export default function NavbarPage() {
                   <FaChevronDown className="text-xs transition-transform group-open:rotate-180" />
                 </summary>
 
-                {/* Fixed container */}
                 <ul className="mt-3 flex flex-col items-center rounded-xl overflow-hidden w-full max-w-sm mx-auto">
                   {registrations.map((item, index) => (
                     <li key={index} className="w-full">
                       <Link
                         to={item.path}
                         className="block w-full text-center text-sm text-gray-600 
-                   hover:bg-[#392c7d] hover:text-white 
                    active:bg-[#392c7d] active:text-white
+                   focus:bg-[#392c7d] focus:text-white
                    transition-colors duration-200 no-underline py-3 px-4"
                         onClick={() => setMobileMenu(false)}
                       >
@@ -195,8 +195,8 @@ export default function NavbarPage() {
                       <Link
                         to={item.path}
                         className="block w-full text-center text-sm text-gray-600 
-                   hover:bg-[#392c7d] hover:text-white 
                    active:bg-[#392c7d] active:text-white
+                   focus:bg-[#392c7d] focus:text-white
                    transition-colors duration-200 no-underline py-3 px-4"
                         onClick={() => setMobileMenu(false)}
                       >

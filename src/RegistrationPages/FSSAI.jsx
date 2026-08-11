@@ -15,7 +15,7 @@ import {
   FaHome,
   FaHandHoldingHeart,
   FaStar,
-  FaQuoteLeft
+  // FaQuoteLeft
 } from "react-icons/fa";
 import {PopularServicesSection } from "../PresenceAndServices";
 
@@ -111,7 +111,7 @@ export default function FSSAI() {
               </p>
               <div className="flex flex-col sm:flex-row gap-4 mt-8 justify-center" >
                 <a 
-                  href="https://wa.me/918686748383?text=I%20am%20interested%20in%20FSSAI%20Registration" 
+                  href="https://wa.me/919948471711?text=I%20am%20interested%20in%20FSSAI%20Registration" 
                   target="_blank" 
                   rel="noopener noreferrer" 
                   className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-[#392c7d] text-white rounded-xl hover:bg-[#2a1f63] transition-all duration-300 shadow-lg"
@@ -349,15 +349,14 @@ export default function FSSAI() {
   </div>
 </section>
        {/* ================= TESTIMONIALS SECTION ================= */}
-<section className="py-16 md:py-24 bg-white relative overflow-hidden">
+{/* <section className="py-16 md:py-24 bg-white relative overflow-hidden">
   
-  {/* Premium Background Decor */}
   <div className="absolute top-0 left-0 -ml-20 -mt-20 h-64 w-64 rounded-full bg-[#392c7d]/5 blur-3xl pointer-events-none"></div>
   <div className="absolute bottom-0 right-0 -mr-20 -mb-20 h-64 w-64 rounded-full bg-[#ff875a]/5 blur-3xl pointer-events-none"></div>
 
   <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
     
-    {/* Section Header */}
+  
     <div 
       className="text-center max-w-3xl mx-auto mb-14"
       data-aos="fade-up"
@@ -375,10 +374,10 @@ export default function FSSAI() {
       </p>
     </div>
 
-    {/* Testimonial Cards Grid */}
+    
     <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
       
-      {/* Card 1: Home Chef / Small Business */}
+    
       <div 
         className="group bg-white p-8 rounded-2xl border border-gray-100 shadow-lg hover:shadow-2xl hover:shadow-[#392c7d]/10 transition-all duration-300 hover:-translate-y-2 relative overflow-hidden"
         data-aos="fade-up"
@@ -415,7 +414,7 @@ export default function FSSAI() {
         </div>
       </div>
 
-      {/* Card 2: Restaurant / Cloud Kitchen Owner */}
+    
       <div 
         className="group bg-white p-8 rounded-2xl border border-gray-100 shadow-lg hover:shadow-2xl hover:shadow-[#392c7d]/10 transition-all duration-300 hover:-translate-y-2 relative overflow-hidden"
         data-aos="fade-up"
@@ -452,7 +451,6 @@ export default function FSSAI() {
         </div>
       </div>
 
-      {/* Card 3: Food Manufacturer / Exporter */}
       <div 
         className="group bg-white p-8 rounded-2xl border border-gray-100 shadow-lg hover:shadow-2xl hover:shadow-[#392c7d]/10 transition-all duration-300 hover:-translate-y-2 relative overflow-hidden"
         data-aos="fade-up"
@@ -491,7 +489,7 @@ export default function FSSAI() {
 
     </div>
   </div>
-</section>
+</section> */}
       {/* ================= PRESENCE & POPULAR SERVICES ================= */}
      
       <PopularServicesSection eyebrow="Beyond FSSAI" />

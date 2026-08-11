@@ -264,12 +264,15 @@ export default function TermsAndConditionsPage() {
             <p className="text-gray-600 leading-relaxed mb-6">
               We do not issue refunds for digital products once the order is confirmed. However, if you are not satisfied or experience issues receiving your product, our support team is here to help.
             </p>
-            <div className="inline-flex items-center gap-2 bg-white px-6 py-3 rounded-full shadow-sm border border-gray-200">
-              <span className="text-gray-600 text-sm">Contact us at:</span>
-              <a href="info@zerocorporates.com" className="font-medium text-[#392c7d] hover:text-[#2a1f63] transition-colors">
-                info@zerocorporates.com
-              </a>
-            </div>
+           <div className="flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-3 bg-white px-6 py-4 rounded-full shadow-sm border border-gray-200 max-w-xs sm:max-w-md mx-auto">
+        <span className="text-gray-600 text-sm whitespace-nowrap">Contact us at:</span>
+        <a 
+          href="mailto:info@zerocorporates.com" 
+          className="font-medium text-[#392c7d] hover:text-[#2a1f63] transition-colors text-sm break-all text-center leading-tight"
+        >
+          info@zerocorporates.com
+        </a>
+      </div>
           </div>
         </div>
       </section>

@@ -3,7 +3,7 @@ import NavbarPage from "../NavbarPage";
 import Footer from "../Footer";
 import AOS from "aos";
 import "aos/dist/aos.css";
-import { FaWhatsapp, FaQuoteLeft, FaArrowRight, FaExclamationTriangle } from "react-icons/fa";
+import { FaWhatsapp,  FaArrowRight, FaExclamationTriangle } from "react-icons/fa";
 import { PopularServicesSection } from "../PresenceAndServices";
 
 // Replace with your actual image path
@@ -57,7 +57,7 @@ export default function IEC() {
         {/* CTA Buttons */}
         <div className="flex flex-col sm:flex-row gap-4 mt-8 justify-center" >
           <a 
-            href="https://wa.me/918686748383?text=I%20am%20interested%20in%20IEC%20Registration" 
+            href="https://wa.me/919948471711?text=I%20am%20interested%20in%20IEC%20Registration" 
             target="_blank" 
             rel="noopener noreferrer" 
             className="inline-flex items-center justify-center gap-2 px-8 py-3.5 bg-[#392c7d] text-white font-semibold rounded-xl hover:bg-[#2a1f63] transition-all duration-300 shadow-lg hover:shadow-[#392c7d]/30"
@@ -105,7 +105,7 @@ export default function IEC() {
               We Provide IEC Registration Services
             </h2>
             <div className="w-24 h-1 mx-auto rounded-full bg-gradient-to-r from-[#392c7d] to-[#ff875a]"></div>
-            <p className="text-gray-600 mt-4 max-w-2xl mx-auto">
+            <p className="text-gray-600 mt-4 max-w-5xl mx-auto">
               Our team offers complete support for Import Export Code (IEC) registration in India. 
               From document preparation to filing with DGFT and quick approval, we ensure a smooth 
               and hassle-free registration process for individuals, startups, SMEs, and corporates.
@@ -309,10 +309,9 @@ export default function IEC() {
         </div>
       </section>
       {/* ================= IEC TESTIMONIALS SECTION ================= */}
-<section className="py-20 md:py-28 bg-white">
+{/* <section className="py-20 md:py-28 bg-white">
   <div className="container mx-auto px-4 sm:px-6 lg:px-8">
     
-    {/* Section Header */}
     <div 
       className="text-center max-w-3xl mx-auto mb-16"
       data-aos="fade-up"
@@ -330,10 +329,10 @@ export default function IEC() {
       </p>
     </div>
 
-    {/* Testimonial Grid */}
+
     <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
       
-      {/* Card 1: Startup Founder */}
+
       <div 
         className="group bg-white rounded-2xl p-6 md:p-8 border border-gray-100 shadow-sm hover:shadow-2xl hover:shadow-[#392c7d]/10 transition-all duration-300 hover:-translate-y-2 relative overflow-hidden"
         data-aos="fade-up"
@@ -364,7 +363,7 @@ export default function IEC() {
         </div>
       </div>
 
-      {/* Card 2: SME Exporter */}
+  
       <div 
         className="group bg-white rounded-2xl p-6 md:p-8 border border-gray-100 shadow-sm hover:shadow-2xl hover:shadow-[#392c7d]/10 transition-all duration-300 hover:-translate-y-2 relative overflow-hidden"
         data-aos="fade-up"
@@ -395,7 +394,7 @@ export default function IEC() {
         </div>
       </div>
 
-      {/* Card 3: Freelancer */}
+   
       <div 
         className="group bg-white rounded-2xl p-6 md:p-8 border border-gray-100 shadow-sm hover:shadow-2xl hover:shadow-[#392c7d]/10 transition-all duration-300 hover:-translate-y-2 relative overflow-hidden"
         data-aos="fade-up"
@@ -428,7 +427,7 @@ export default function IEC() {
 
     </div>
   </div>
-</section>
+</section> */}
 
     
       <PopularServicesSection eyebrow="Beyond IEC" />

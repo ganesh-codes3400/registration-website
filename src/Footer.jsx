@@ -202,31 +202,86 @@ export default function Footer() {
         </div>
       </footer>
 
-      {/* ================= FLOATING ACTION BUTTONS ================= */}
-             {/* ================= FLOATING ACTION BUTTONS ================= */}
-      <div className="fixed bottom-6 left-4 right-4 z-50 flex flex-col gap-3 sm:left-auto sm:right-6 sm:w-44">
-        
-        {/* Call Button */}
-        <a
-          href="tel:+919948471711"
-          className="flex items-center justify-center gap-2 bg-[#C00000] hover:bg-[#A00000] text-white font-semibold text-sm py-2.5 rounded-lg shadow-lg transition-all duration-300 hover:scale-105 active:scale-95"
-        >
-          <FaPhoneAlt className="text-sm" />
-          +91 99484 71711
-        </a>
+    
+            {/* ================= FLOATING ACTION BUTTONS ================= */}   {/* ================= FLOATING ACTION BUTTONS (PROFESSIONAL LAYER) ================= */}
+ <div
+  className="footer-action-bar
+    fixed bottom-0 left-0 right-0 z-[9999]
+    flex justify-center
+    px-4 pt-3 pb-5
 
-        {/* WhatsApp Button */}
-        <a
-          href="https://wa.me/919948471711?text=Hi%2C%20I%E2%80%99m%20interested%20in%20Service"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="flex items-center justify-center gap-2 bg-[#25D366] hover:bg-[#20BD5B] text-white font-semibold text-sm py-2.5 rounded-lg shadow-lg transition-all duration-300 hover:scale-105 active:scale-95"
-        >
-          <FaWhatsapp className="text-base" />
-          CHAT ON WHATSAPP
-        </a>
+    bg-gradient-to-t
+    from-[#1a1040]/90
+    via-[#1a1040]/60
+    to-transparent
+    backdrop-blur-sm
 
-      </div>
+    lg:bottom-6
+    lg:left-auto
+    lg:right-6
+    lg:p-0
+    lg:bg-none
+    lg:backdrop-blur-none
+  "
+>
+  <div className="flex flex-col gap-3 w-full max-w-xs">
+
+    {/* Call Button */}
+    <a
+      href="tel:+919948471711"
+      className="
+        flex items-center justify-center gap-2
+        w-full
+        bg-[#C00000]
+        hover:bg-[#A00000]
+        text-white
+        font-bold
+        text-sm
+        py-2.5
+        rounded-xl
+
+        shadow-[0_8px_30px_rgba(192,0,0,0.45)]
+        lg:shadow-none
+
+        transition-all duration-300
+        hover:scale-[1.02]
+        active:scale-95
+      "
+    >
+      <FaPhoneAlt className="text-base" />
+      <span className="text-xs">+91 9948471711</span>
+    </a>
+
+    {/* WhatsApp Button */}
+    <a
+      href="https://wa.me/919948471711?text=Hi%2C%20I%E2%80%99m%20interested%20in%20Service"
+      target="_blank"
+      rel="noopener noreferrer"
+      className="
+        flex items-center justify-center gap-2
+        w-full
+        bg-[#25D366]
+        hover:bg-[#20BD5B]
+        text-white
+        font-bold
+        text-base
+        py-2.5
+        rounded-xl
+
+        shadow-[0_8px_30px_rgba(37,211,102,0.45)]
+        lg:shadow-none
+
+        transition-all duration-300
+        hover:scale-[1.02]
+        active:scale-95
+      "
+    >
+      <FaWhatsapp className="text-base" />
+      <span className="text-xs">CHAT ON WHATSAPP</span>
+    </a>
+
+  </div>
+</div>
     </>
   );
 }

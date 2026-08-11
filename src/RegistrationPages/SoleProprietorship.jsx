@@ -3,7 +3,7 @@ import NavbarPage from "../NavbarPage";
 import Footer from "../Footer";
 import AOS from "aos";
 import "aos/dist/aos.css";
-import { FaWhatsapp, FaStar, FaBriefcase, FaHandHoldingHeart,  FaQuoteLeft,FaRocket } from "react-icons/fa";
+import { FaWhatsapp, FaStar, FaBriefcase, FaHandHoldingHeart, FaRocket } from "react-icons/fa";
 
 import {  PopularServicesSection } from "../PresenceAndServices";
 
@@ -16,33 +16,7 @@ export default function SoleProprietorship() {
     AOS.init({ duration: 1000, once: true, offset: 100 });
   }, []);
 
-  // Testimonials Data
-  const testimonialsData = [
-    {
-      id: 1,
-      name: "Ramesh Kumar",
-      role: "Local Grocery Owner",
-      text: "Zero Corporates made registering my sole proprietorship incredibly easy. I had my certificate within days, and now I can legally operate my shop with confidence.",
-      rating: 5,
-      image: "https://i.pravatar.cc/150?img=1",
-    },
-    {
-      id: 2,
-      name: "Sneha Sharma",
-      role: "Freelance Graphic Designer",
-      text: "As a freelancer, I needed a quick and affordable way to formalize my business. The team at Zero Corporates guided me through the entire process hassle-free.",
-      rating: 5,
-      image: "https://i.pravatar.cc/150?img=2",
-    },
-    {
-      id: 3,
-      name: "Suresh Patel",
-      role: "Local Trader",
-      text: "I was confused about the documents required. Their expert team took care of everything, and I got my sole proprietorship registration done without any stress.",
-      rating: 5,
-      image: "https://i.pravatar.cc/150?img=3",
-    },
-  ];
+ 
 
   // Step Process Data
   const steps = [
@@ -80,7 +54,7 @@ export default function SoleProprietorship() {
               </p>
               <div className="flex flex-col sm:flex-row gap-4 mt-8 justify-center" >
                 <a 
-                  href="https://wa.me/918686748383?text=I%20am%20interested%20in%20Sole%20Proprietorship%20Registration" 
+                  href="https://wa.me/919948471711?text=I%20am%20interested%20in%20Sole%20Proprietorship%20Registration" 
                   target="_blank" 
                   rel="noopener noreferrer" 
                   className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-[#392c7d] text-white rounded-xl hover:bg-[#2a1f63] transition-all duration-300 shadow-lg"
@@ -155,92 +129,8 @@ export default function SoleProprietorship() {
         </div>
       </section>
 
-      {/* ================= TESTIMONIALS SECTION ================= */}
-           {/* ================= TESTIMONIALS SECTION ================= */}
-      <section className="py-16 md:py-24 bg-white relative overflow-hidden">
-        
-        {/* Premium Background Decor */}
-        <div className="absolute -top-20 -right-20 h-64 w-64 rounded-full bg-[#392c7d]/5 blur-3xl pointer-events-none"></div>
-        <div className="absolute -bottom-20 -left-20 h-64 w-64 rounded-full bg-[#ff875a]/5 blur-3xl pointer-events-none"></div>
-
-        <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-          
-          {/* Section Header */}
-          <div 
-            className="text-center max-w-3xl mx-auto mb-14"
-            data-aos="fade-up"
-            data-aos-delay="100"
-          >
-            <span className="inline-block px-4 py-1.5 rounded-full bg-[#392c7d]/10 text-[#392c7d] text-xs font-semibold uppercase tracking-wider mb-4">
-              Real Stories
-            </span>
-            <h2 className="text-3xl sm:text-4xl font-bold mb-4 text-transparent bg-clip-text bg-gradient-to-r from-[#392c7d] to-[#ff6b35]">
-              What Our Sole Proprietors Say
-            </h2>
-            <div className="w-24 h-1 mx-auto rounded-full bg-gradient-to-r from-[#392c7d] to-[#ff875a]"></div>
-            <p className="text-gray-600 mt-4 text-lg max-w-xl mx-auto !ml-[120px]">
-              Real feedback from freelancers, traders, and small business owners who trusted us.
-            </p>
-          </div>
-
-          {/* Testimonial Cards Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            
-            {testimonialsData.map((item, index) => (
-              <div 
-                key={item.id}
-                className="group bg-white p-8 rounded-2xl border border-gray-100 shadow-lg hover:shadow-2xl hover:shadow-[#392c7d]/10 transition-all duration-300 hover:-translate-y-2 relative overflow-hidden"
-                data-aos="fade-up"
-                data-aos-delay={200 + (index * 100)}
-              >
-                {/* Hover Background Effect */}
-                <div className="absolute top-0 right-0 -mr-12 -mt-12 w-32 h-32 rounded-full bg-[#392c7d]/5 transition-all duration-300 group-hover:scale-150"></div>
-                
-                {/* Top Section: Rating */}
-                <div className="relative z-10 flex items-center gap-1 mb-4">
-                  {[...Array(5)].map((_, i) => (
-                    <FaStar key={i} className="text-[#ff875a] text-sm" />
-                  ))}
-                </div>
-
-                {/* Quote Icon */}
-                <div className="relative z-10 mb-4">
-                  <FaQuoteLeft className="text-3xl text-[#392c7d]/10 group-hover:text-[#392c7d]/20 transition-colors duration-300" />
-                </div>
-
-                {/* Feedback Text */}
-                <div className="relative z-10">
-                  <p className="text-gray-600 leading-relaxed text-sm italic mb-6">
-                    "{item.text}"
-                  </p>
-                  
-                  {/* User Info */}
-                  <div className="flex items-center gap-4 pt-4 border-t border-gray-100">
-                    <img 
-                      src={item.image} 
-                      alt={item.name} 
-                      className="w-12 h-12 rounded-full object-cover border-2 border-[#392c7d]/20 group-hover:border-[#392c7d] transition-colors duration-300" 
-                    />
-                    <div className="flex flex-col">
-                      <h4 className="font-bold text-gray-900 text-sm">
-                        {item.name}
-                      </h4>
-                      <p className="text-xs text-gray-500">
-                        {item.role}
-                      </p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-      {/* ================= PRESENCE & POPULAR SERVICES ================= */}
-      {/* <PresenceSection
-        serviceName="Sole Proprietorship Registration"
-        basePath="/registration/sole-proprietorship"
-      /> */}
+     
+    
       <PopularServicesSection eyebrow="Beyond Sole Proprietorship" />
 
       <Footer />

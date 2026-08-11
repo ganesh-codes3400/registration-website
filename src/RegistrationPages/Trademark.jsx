@@ -12,7 +12,7 @@ import {
   FaGavel,
   FaShieldAlt,
   FaHandHoldingHeart,
-  FaStar, FaQuoteLeft 
+  // FaStar, FaQuoteLeft 
 } from "react-icons/fa";
 import {PopularServicesSection } from "../PresenceAndServices";
 import imageTrade from '../assets/TrademarkReg.png';
@@ -94,7 +94,7 @@ export default function Trademark() {
               </p>
              <div className="flex flex-col sm:flex-row gap-4 mt-8 justify-center" >
                 <a 
-                  href="https://wa.me/918686748383?text=I%20am%20interested%20in%20Trademark%20Registration" 
+                  href="https://wa.me/919948471711?text=I%20am%20interested%20in%20Trademark%20Registration" 
                   target="_blank" 
                   rel="noopener noreferrer" 
                   className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-[#392c7d] text-white rounded-xl hover:bg-[#2a1f63] transition-all duration-300 shadow-lg"
@@ -331,7 +331,7 @@ export default function Trademark() {
         </div>
 
         <a
-          href="https://wa.me/918686748383?text=I%20am%20interested%20in%20Trademark%20Registration"
+          href="https://wa.me/919948471711?text=I%20am%20interested%20in%20Trademark%20Registration"
           target="_blank"
           rel="noopener noreferrer"
           className="flex items-center gap-3 px-8 py-4 bg-white text-[#392c7d] rounded-2xl font-semibold hover:scale-105 transition-all duration-300 shadow-xl whitespace-nowrap"
@@ -350,150 +350,7 @@ export default function Trademark() {
       {/* ================= PRESENCE & POPULAR SERVICES ================= */}
       
       <PopularServicesSection eyebrow="Beyond Trade Mark" />
-      {/* ================= TESTIMONIALS SECTION ================= */}
-          <section className="py-16 md:py-24 bg-white relative overflow-hidden">
-            
-            {/* Premium Background Decor */}
-            <div className="absolute top-0 left-0 -ml-20 -mt-20 h-64 w-64 rounded-full bg-[#392c7d]/5 blur-3xl pointer-events-none"></div>
-            <div className="absolute bottom-0 right-0 -mr-20 -mb-20 h-64 w-64 rounded-full bg-[#ff875a]/5 blur-3xl pointer-events-none"></div>
-
-            <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-              
-              {/* Section Header */}
-              <div 
-                className="text-center max-w-3xl mx-auto mb-14"
-                data-aos="fade-up"
-                data-aos-delay="100"
-              >
-                <span className="inline-block px-4 py-1.5 rounded-full bg-[#392c7d]/10 text-[#392c7d] text-xs font-semibold uppercase tracking-wider mb-4">
-                  Brand Protection
-                </span>
-                <h2 className="text-3xl sm:text-4xl font-bold mb-4 text-transparent bg-clip-text bg-gradient-to-r from-[#392c7d] to-[#ff6b35]">
-                  Protected by Our Trademark Service
-                </h2>
-                <div className="w-24 h-1 mx-auto rounded-full bg-gradient-to-r from-[#392c7d] to-[#ff875a]"></div>
-                <p className="text-gray-600 mt-4 text-lg">
-                  Real experiences from businesses that secured their brand identity with our help.
-                </p>
-              </div>
-
-              {/* Testimonial Cards Grid */}
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-                
-                {/* Card 1: Startup Founder */}
-                <div 
-                  className="group bg-white p-8 rounded-2xl border border-gray-100 shadow-lg hover:shadow-2xl hover:shadow-[#392c7d]/10 transition-all duration-300 hover:-translate-y-2 relative overflow-hidden"
-                  data-aos="fade-up"
-                  data-aos-delay="200"
-                >
-                  <div className="absolute top-0 right-0 -mr-12 -mt-12 w-32 h-32 rounded-full bg-[#392c7d]/5 transition-all duration-300 group-hover:scale-150"></div>
-                  
-                  <div className="relative z-10 flex items-center gap-1 mb-4">
-                    {[...Array(5)].map((_, i) => (
-                      <FaStar key={i} className="text-[#ff875a] text-sm" />
-                    ))}
-                  </div>
-
-                  <div className="relative z-10 mb-4">
-                    <FaQuoteLeft className="text-3xl text-[#392c7d]/10 group-hover:text-[#392c7d]/20 transition-colors duration-300" />
-                  </div>
-
-                  <div className="relative z-10">
-                    <p className="text-gray-600 leading-relaxed text-sm italic mb-6">
-                      "We were launching our new product and needed to protect our brand name. Zero Corporates handled the entire trademark search and application process flawlessly. I'm relieved to have the ™ symbol on our brand now!"
-                    </p>
-                    
-                    <div className="flex items-center gap-4 pt-4 border-t border-gray-100">
-                      <img 
-                        src="https://i.pravatar.cc/150?img=8" 
-                        alt="Client" 
-                        className="w-12 h-12 rounded-full object-cover border-2 border-[#392c7d]/20 group-hover:border-[#392c7d] transition-colors duration-300" 
-                      />
-                      <div>
-                        <h4 className="font-bold text-gray-900 text-sm">Vikram Reddy</h4>
-                        <p className="text-xs text-gray-500">Founder, UrbanCart</p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-
-                {/* Card 2: Small Business Owner */}
-                <div 
-                  className="group bg-white p-8 rounded-2xl border border-gray-100 shadow-lg hover:shadow-2xl hover:shadow-[#392c7d]/10 transition-all duration-300 hover:-translate-y-2 relative overflow-hidden"
-                  data-aos="fade-up"
-                  data-aos-delay="300"
-                >
-                  <div className="absolute top-0 right-0 -mr-12 -mt-12 w-32 h-32 rounded-full bg-[#392c7d]/5 transition-all duration-300 group-hover:scale-150"></div>
-                  
-                  <div className="relative z-10 flex items-center gap-1 mb-4">
-                    {[...Array(5)].map((_, i) => (
-                      <FaStar key={i} className="text-[#ff875a] text-sm" />
-                    ))}
-                  </div>
-
-                  <div className="relative z-10 mb-4">
-                    <FaQuoteLeft className="text-3xl text-[#392c7d]/10 group-hover:text-[#392c7d]/20 transition-colors duration-300" />
-                  </div>
-
-                  <div className="relative z-10">
-                    <p className="text-gray-600 leading-relaxed text-sm italic mb-6">
-                      "We run a chain of bakeries, and someone was trying to copy our logo. Zero Corporates guided us through filing the objection and we won! Now our trademark is officially registered with the ® symbol."
-                    </p>
-                    
-                    <div className="flex items-center gap-4 pt-4 border-t border-gray-100">
-                      <img 
-                        src="https://i.pravatar.cc/150?img=19" 
-                        alt="Client" 
-                        className="w-12 h-12 rounded-full object-cover border-2 border-[#392c7d]/20 group-hover:border-[#392c7d] transition-colors duration-300" 
-                      />
-                      <div>
-                        <h4 className="font-bold text-gray-900 text-sm">Stella</h4>
-                        <p className="text-xs text-gray-500">Owner, Sweet Treats Bakery</p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-
-                {/* Card 3: Freelancer / Individual Creator */}
-                <div 
-                  className="group bg-white p-8 rounded-2xl border border-gray-100 shadow-lg hover:shadow-2xl hover:shadow-[#392c7d]/10 transition-all duration-300 hover:-translate-y-2 relative overflow-hidden"
-                  data-aos="fade-up"
-                  data-aos-delay="400"
-                >
-                  <div className="absolute top-0 right-0 -mr-12 -mt-12 w-32 h-32 rounded-full bg-[#392c7d]/5 transition-all duration-300 group-hover:scale-150"></div>
-                  
-                  <div className="relative z-10 flex items-center gap-1 mb-4">
-                    {[...Array(5)].map((_, i) => (
-                      <FaStar key={i} className="text-[#ff875a] text-sm" />
-                    ))}
-                  </div>
-
-                  <div className="relative z-10 mb-4">
-                    <FaQuoteLeft className="text-3xl text-[#392c7d]/10 group-hover:text-[#392c7d]/20 transition-colors duration-300" />
-                  </div>
-
-                  <div className="relative z-10">
-                    <p className="text-gray-600 leading-relaxed text-sm italic mb-6">
-                      "As a freelance graphic designer, my brand name is my biggest asset. I was nervous about the legal process, but their team made it feel so simple. I'm officially protected now!"
-                    </p>
-                    
-                    <div className="flex items-center gap-4 pt-4 border-t border-gray-100">
-                      <img 
-                        src="https://i.pravatar.cc/150?img=43" 
-                        alt="Client" 
-                        className="w-12 h-12 rounded-full object-cover border-2 border-[#392c7d]/20 group-hover:border-[#392c7d] transition-colors duration-300" 
-                      />
-                      <div>
-                        <h4 className="font-bold text-gray-900 text-sm">Neela Jhoshi</h4>
-                        <p className="text-xs text-gray-500">Freelance UI/UX Designer</p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-
-              </div>
-            </div>
-          </section>
+     
 
       <Footer />
     </>

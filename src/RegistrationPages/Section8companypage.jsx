@@ -9,8 +9,7 @@ import {
   FaArrowRight, 
 
   FaBuilding, 
-  
-  FaQuoteLeft,
+
   FaHandsHelping,
  
 } from "react-icons/fa";
@@ -106,7 +105,7 @@ export default function Section8Company() {
               </p>
               <div className="flex flex-col sm:flex-row gap-4 mt-8 justify-center" >
                 <a 
-                  href="https://wa.me/918686748383?text=I%20am%20interested%20in%20Section%208%20Company%20Registration" 
+                  href="https://wa.me/919948471711?text=I%20am%20interested%20in%20Section%208%20Company%20Registration" 
                   target="_blank" 
                   rel="noopener noreferrer" 
                   className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-[#392c7d] text-white rounded-xl hover:bg-[#2a1f63] transition-all duration-300 shadow-lg"
@@ -252,7 +251,7 @@ export default function Section8Company() {
 
           <div className="flex flex-wrap justify-center gap-4">
             <a 
-              href="https://wa.me/918686748383?text=I%20am%20interested%20in%20Section%208%20Company%20Registration" 
+              href="https://wa.me/919948471711?text=I%20am%20interested%20in%20Section%208%20Company%20Registration" 
               target="_blank" 
               rel="noopener noreferrer" 
               className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-[#392c7d] text-white rounded-xl hover:bg-[#2a1f63] transition-all duration-300 shadow-lg"
@@ -263,85 +262,7 @@ export default function Section8Company() {
         </div>
       </section>
 
-      {/* ================= TESTIMONIALS SECTION ================= */}
-      <section className="relative overflow-hidden py-20 md:py-28 bg-gradient-to-br from-[#f8f5ff] via-white to-[#f0edff]">
-        <div className="absolute top-0 left-0 -ml-32 -mt-32 h-[500px] w-[500px] rounded-full bg-[#392c7d]/5 blur-3xl pointer-events-none"></div>
-        <div className="absolute bottom-0 right-0 -mr-32 -mb-32 h-[500px] w-[500px] rounded-full bg-[#ff875a]/5 blur-3xl pointer-events-none"></div>
-
-        <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-          <div className="text-center max-w-3xl mx-auto mb-16 !mt-[-40px]" data-aos="fade-up" data-aos-delay="100">
-            <span className="inline-block px-4 py-1.5 rounded-full bg-[#392c7d]/10 text-[#392c7d] text-xs font-semibold uppercase tracking-wider mb-4">
-              Impact Stories
-            </span>
-            <h2 className="text-4xl sm:text-5xl font-bold mb-4 text-transparent bg-clip-text bg-gradient-to-r from-[#392c7d] to-[#ff6b35]">
-              What Our Non-Profits Say
-            </h2>
-            <div className="w-20 h-1 mx-auto rounded-full bg-gradient-to-r from-[#392c7d] to-[#ff875a]"></div>
-            <p className="text-gray-600 mt-4 text-lg max-w-2xl mx-auto leading-relaxed">
-              Real feedback from NGOs, trusts, and foundations who chose Section 8.
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {/* Testimonial 1 */}
-            <div className="bg-white p-6 rounded-2xl shadow-xl border border-gray-100 relative overflow-hidden" data-aos="fade-up" data-aos-delay="200">
-              <div className="absolute top-0 right-0 -mr-8 -mt-8 w-24 h-24 rounded-full bg-[#392c7d]/5"></div>
-              <div className="flex items-center gap-2 mb-4 text-[#ff875a] text-sm font-medium">
-                <FaQuoteLeft className="text-[#392c7d]/20 text-3xl" />
-                <span>Client Testimonial</span>
-              </div>
-              <p className="text-gray-700 leading-relaxed italic mb-6">
-                "We were operating as a Trust for years, but we needed more credibility to apply for government grants. Zero Corporates helped us register as a Section 8 Company seamlessly. Our donors trust us more than ever."
-              </p>
-              <div className="flex items-center gap-4 pt-4 border-t border-gray-100">
-                <img src="https://i.pravatar.cc/150?img=43" alt="Client" className="w-12 h-12 rounded-full object-cover border-2 border-[#392c7d]/20" />
-                <div>
-                  <h4 className="font-bold text-gray-900">Anna bell</h4>
-                  <p className="text-sm text-gray-500">Founder, GreenFuture Foundation</p>
-                </div>
-              </div>
-            </div>
-
-            {/* Testimonial 2 */}
-            <div className="bg-white p-6 rounded-2xl shadow-xl border border-gray-100 relative overflow-hidden" data-aos="fade-up" data-aos-delay="300">
-              <div className="absolute top-0 right-0 -mr-8 -mt-8 w-24 h-24 rounded-full bg-[#392c7d]/5"></div>
-              <div className="flex items-center gap-2 mb-4 text-[#ff875a] text-sm font-medium">
-                <FaQuoteLeft className="text-[#392c7d]/20 text-3xl" />
-                <span>Client Testimonial</span>
-              </div>
-              <p className="text-gray-700 leading-relaxed italic mb-6">
-                "Section 8 gave us the tax exemptions we desperately needed to maximize our fundraising. The team at Zero Corporates guided us through the entire FCRA and Section 80G compliance. Highly recommended!"
-              </p>
-              <div className="flex items-center gap-4 pt-4 border-t border-gray-100">
-                <img src="https://i.pravatar.cc/150?img=44" alt="Client" className="w-12 h-12 rounded-full object-cover border-2 border-[#392c7d]/20" />
-                <div>
-                  <h4 className="font-bold text-gray-900">Thaslima</h4>
-                  <p className="text-sm text-gray-500">Director, EducationForAll NGO</p>
-                </div>
-              </div>
-            </div>
-
-            {/* Testimonial 3 */}
-            <div className="bg-white p-6 rounded-2xl shadow-xl border border-gray-100 relative overflow-hidden" data-aos="fade-up" data-aos-delay="400">
-              <div className="absolute top-0 right-0 -mr-8 -mt-8 w-24 h-24 rounded-full bg-[#392c7d]/5"></div>
-              <div className="flex items-center gap-2 mb-4 text-[#ff875a] text-sm font-medium">
-                <FaQuoteLeft className="text-[#392c7d]/20 text-3xl" />
-                <span>Client Testimonial</span>
-              </div>
-              <p className="text-gray-700 leading-relaxed italic mb-6">
-                "Starting a charitable organization was a dream, and the team at Zero Corporates made the legal process incredibly easy. Our Section 8 Company was approved in no time!"
-              </p>
-              <div className="flex items-center gap-4 pt-4 border-t border-gray-100">
-                <img src="https://i.pravatar.cc/150?img=47" alt="Client" className="w-12 h-12 rounded-full object-cover border-2 border-[#392c7d]/20" />
-                <div>
-                  <h4 className="font-bold text-gray-900">Angel Alina</h4>
-                  <p className="text-sm text-gray-500">Founder, Rural Health Mission</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+      
 
       <PopularServicesSection eyebrow="Beyond Section 8 Company" />
       <Footer />

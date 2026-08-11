@@ -9,13 +9,13 @@ import {
 
   
   ArrowRight,
-  Star,
+  // Star,
  
 } from "lucide-react";
 
 // Replace with your actual image path
 import gstImage from "../assets/gst.png"; // or use a public URL
-import gstImageRegistration from "../assets/gst registartion.png"
+import gstImageRegistration from "../assets/gst-registration.png"
 
 
 function Eyebrow({ children }) {
@@ -61,14 +61,14 @@ export default function GST() {
     AOS.init({ duration: 1000, once: true, offset: 100 });
   }, []);
 
-  const TESTIMONIALS = [
-  { name: "Rajeshwari Nair", text: "Quick turnaround time and clear communication throughout the LLP registration process." },
-  { name: "Meera Joshi", text: "Great experience with GST filing — everything managed on time with reminders and updates." },
-  { name: "Arjun Patel", text: "Trademark registration went smoothly. The team kept us updated at every step." },
-  { name: "Deepika Arora", text: "Registration was easy with their guidance. I appreciated the regular updates." },
-  { name: "Tina Paul", text: "Food license renewal was completed quickly by an always responsive, polite team." },
-  { name: "Aishwarya Pillai", text: "They made our FSSAI and trade license process completely stress-free." },
-]
+//   const TESTIMONIALS = [
+//   { name: "Rajeshwari Nair", text: "Quick turnaround time and clear communication throughout the LLP registration process." },
+//   { name: "Meera Joshi", text: "Great experience with GST filing — everything managed on time with reminders and updates." },
+//   { name: "Arjun Patel", text: "Trademark registration went smoothly. The team kept us updated at every step." },
+//   { name: "Deepika Arora", text: "Registration was easy with their guidance. I appreciated the regular updates." },
+//   { name: "Tina Paul", text: "Food license renewal was completed quickly by an always responsive, polite team." },
+//   { name: "Aishwarya Pillai", text: "They made our FSSAI and trade license process completely stress-free." },
+// ]
 
 
 
@@ -103,7 +103,7 @@ export default function GST() {
                 seamlessly and stay compliant.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 mt-6 justify-center" >
-                <a href="https://wa.me/918686748383?text=I%20am%20interested%20in%20GST%20Registration" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-[#392c7d] text-white rounded-xl hover:bg-[#2a1f63] transition-all duration-300 shadow-lg">
+                <a href="https://wa.me/919948471711?text=I%20am%20interested%20in%20GST%20Registration" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-[#392c7d] text-white rounded-xl hover:bg-[#2a1f63] transition-all duration-300 shadow-lg">
                   <FaWhatsapp /> Get Started on WhatsApp
                 </a>
               </div>
@@ -361,7 +361,7 @@ export default function GST() {
                   <Eyebrow>Beyond GST</Eyebrow>
                   <h2 className="mt-3 font-display text-3xl text-[#101B33] sm:text-4xl">Our popular services</h2>
 
-                  <div className="mt-8 flex flex-wrap gap-3">
+                  <div className="mt-8 flex flex-wrap justify-center gap-3">
                      {SERVICES.map((s) => (
                       <Chip key={s.path} label={s.label} href={s.path} />
                     ))}
@@ -371,7 +371,7 @@ export default function GST() {
 
 
 
-        <section className="mx-auto max-w-6xl px-6 py-20">
+        {/* <section className="mx-auto max-w-6xl px-6 py-20">
           <Eyebrow>Client voices</Eyebrow>
           <h2 className="mt-3 font-display text-3xl text-[#101B33] sm:text-4xl">What clients say about us</h2>
 
@@ -391,7 +391,7 @@ export default function GST() {
               </figure>
             ))}
           </div>
-        </section>
+        </section> */}
 
       <Footer />
     </>

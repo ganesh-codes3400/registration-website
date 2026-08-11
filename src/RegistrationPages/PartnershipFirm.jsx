@@ -45,7 +45,7 @@ export default function PartnershipFirm() {
               </p>
               <div className="flex flex-col sm:flex-row gap-4 mt-8 justify-center">
                 <a 
-                  href="https://wa.me/918686748383?text=I%20am%20interested%20in%20Partnership%20Firm%20Registration" 
+                  href="https://wa.me/919948471711?text=I%20am%20interested%20in%20Partnership%20Firm%20Registration" 
                   target="_blank" 
                   rel="noopener noreferrer" 
                   className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-[#392c7d] text-white rounded-xl hover:bg-[#2a1f63] transition-all duration-300 shadow-lg"
@@ -92,7 +92,7 @@ export default function PartnershipFirm() {
               ))}
             </div>
             
-            <p className="mt-[30px] text-center text-gray-600 leading-relaxed">
+            <p className=" pt-10 text-center text-gray-600 leading-relaxed">
               With Zero Corporates, you don’t just register your partnership firm — you set up your 
               business with a reliable partner who ensures compliance and legal security.
             </p>

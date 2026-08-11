@@ -12,13 +12,13 @@ import {
 
  
 
-  Star,
+  // Star,
 
 } from "lucide-react";
 import NavbarPage from "../NavbarPage";
 import Footer from "../Footer";
 import { FaWhatsapp, FaArrowRight } from "react-icons/fa";
-import gstImageRegistration from '../assets/gst registartion.png'
+import gstImageRegistration from '../assets/gst-registration.png'
 /* ---------------------------------------------------------------------- */
 /*  Content                                                                */
 /* ---------------------------------------------------------------------- */
@@ -40,18 +40,18 @@ const WHO_NEEDS = [
 
 
 
+console.log('hiiii, rayala')
 
 
 
-
-const TESTIMONIALS = [
-  { name: "Harish Rao", text: "Startup India and Trademark registration both done perfectly. Highly professional!" },
-  { name: "Rohit Mehta", text: "Trademark registration was simple and affordable, with updates at every stage." },
-  { name: "Amit Yadav", text: "Our food license was approved quickly — great guidance from start to finish." },
-  { name: "Harish Reddy", text: "Filing GST returns is now stress-free, thanks to their timely reminders." },
-  { name: "Nikita Jain", text: "Highly recommended for startups — they guided me through DPIIT registration smoothly." },
-  { name: "Karthik Dev", text: "Quick and reliable service for IEC registration. Very satisfied with the support." },
-];
+// const TESTIMONIALS = [
+//   { name: "Harish Rao", text: "Startup India and Trademark registration both done perfectly. Highly professional!" },
+//   { name: "Rohit Mehta", text: "Trademark registration was simple and affordable, with updates at every stage." },
+//   { name: "Amit Yadav", text: "Our food license was approved quickly — great guidance from start to finish." },
+//   { name: "Harish Reddy", text: "Filing GST returns is now stress-free, thanks to their timely reminders." },
+//   { name: "Nikita Jain", text: "Highly recommended for startups — they guided me through DPIIT registration smoothly." },
+//   { name: "Karthik Dev", text: "Quick and reliable service for IEC registration. Very satisfied with the support." },
+// ];
 
 /* ---------------------------------------------------------------------- */
 /*  Small building blocks                                                  */
@@ -107,47 +107,53 @@ export default function MSME() {
         {/* ---------------------------------------------------------- HERO */}
 
         {/* ================= UDYAM (MSME) REGISTRATION CONTENT ================= */}
-        <section className="relative overflow-hidden py-12 md:py-18 bg-white">
-
+            <section className="relative overflow-hidden py-16 md:py-24 bg-white">
           {/* Decorative Background Blobs */}
           <div className="absolute top-0 right-0 -mr-20 -mt-20 h-96 w-96 rounded-full bg-[#392c7d]/5 blur-3xl pointer-events-none"></div>
           <div className="absolute bottom-0 left-0 -ml-20 -mb-20 h-72 w-72 rounded-full bg-[#ff875a]/5 blur-3xl pointer-events-none"></div>
 
           <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-            <div className="max-w-5xl mx-auto">
+            <div className="max-w-6xl mx-auto">
 
-              {/* Header */}
-              <div className="text-center mb-12" data-aos="fade-up">
-                <h2 className="text-3xl sm:text-5xl font-bold mb-4 text-transparent bg-clip-text bg-gradient-to-r from-[#392c7d] to-[#ff6b35]">
+              {/* ================= HEADER ================= */}
+              <div className="text-center mb-16" data-aos="fade-up">
+                {/* <span className="inline-block px-4 py-1.5 rounded-full bg-[#392c7d]/10 text-[#392c7d] text-xs font-semibold uppercase tracking-wider mb-4">
+                   Registration
+                </span> */}
+                <h2 className="text-4xl sm:text-5xl font-bold mb-4 text-transparent bg-clip-text bg-gradient-to-r from-[#392c7d] to-[#ff6b35]">
                   MSME Registration
                 </h2>
                 <div className="w-24 h-1 mx-auto rounded-full bg-gradient-to-r from-[#392c7d] to-[#ff875a]"></div>
-                <p className="text-gray-600 mt-4 max-w-2xl mx-auto !ml-[190px]">
-                  We provide complete assistance for MSME Registration.
-                  From preparing documents to submitting the application and generating your MSME Certificate,
-                  our team ensures a smooth and error-free process.
+                <p className="text-gray-600 mt-6 max-w-5xl mx-auto px-4 text-lg leading-relaxed">
+                  We provide complete assistance for MSME Registration. From preparing documents to submitting the application and generating your MSME Certificate, our team ensures a smooth and error-free process.
                 </p>
               </div>
 
-              {/* Intro & Features Grid */}
-              <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 mb-16" data-aos="fade-up">
-                <div className="space-y-4">
-                  <p className="text-gray-700 leading-relaxed">
-                    <strong>We Provide End-to-End MSME Registration Service.</strong> At <strong>Zero Corporates</strong>,
-                    we offer complete assistance for <em>MSME Registration</em>.
+              {/* ================= INTRO & FEATURES GRID ================= */}
+              <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 mb-20 items-start" data-aos="fade-up">
+                
+                {/* Left: Description */}
+                <div className="space-y-6">
+                  <p className="text-gray-700 leading-relaxed text-lg">
+                    <span className="font-bold text-[#392c7d]">We Provide End-to-End MSME Registration Service.</span> At <strong>Zero Corporates</strong>, we offer complete assistance for MSME Registration.
                   </p>
-                  <p className="text-gray-700 leading-relaxed">
-                    <strong>MSME Registration</strong> (earlier known as MSME registration) is a government certification
-                    that recognizes small and medium businesses and provides them with various benefits.
-                    It is a completely online process introduced by the Ministry of MSME, Government of India.
-                  </p>
-                  <p className="text-gray-700 leading-relaxed">
+                  <div className="bg-[#f8f5ff] p-6 rounded-2xl border border-[#392c7d]/10">
+                    <p className="text-gray-700 leading-relaxed">
+                      <strong>MSME Registration</strong> (earlier known as Udyam Registration) is a government certification that recognizes small and medium businesses. It is a completely online process introduced by the Ministry of MSME, Government of India.
+                    </p>
+                  </div>
+                  <p className="text-gray-600 leading-relaxed">
                     With us, you can focus on growing your business while we handle the compliance and registration part seamlessly.
                   </p>
                 </div>
-                <div className="bg-[#f8f5ff] p-6 rounded-2xl border border-[#392c7d]/10 shadow-sm space-y-3">
-                  <h4 className="font-bold text-[#392c7d] text-lg">Our Key Services:</h4>
-                  <ul className="space-y-2">
+
+                {/* Right: Features Box */}
+                <div className="bg-white p-8 rounded-2xl shadow-xl border border-gray-100">
+                  <h4 className="text-xl font-bold text-[#392c7d] mb-6 flex items-center gap-2">
+                    <span className="w-2 h-2 rounded-full bg-[#ff875a]"></span>
+                    Our Key Services:
+                  </h4>
+                  <ul className="space-y-4">
                     {[
                       "Expert Guidance: Professional support to avoid rejection or errors",
                       "Document Assistance: Help in arranging and validating documents",
@@ -156,27 +162,25 @@ export default function MSME() {
                       "Post-Registration Support: Updates, modifications, and renewals"
                     ].map((item, index) => (
                       <li key={index} className="flex items-start gap-3 text-gray-600 text-sm">
-                        <span className="flex-shrink-0 w-5 h-5 rounded-full bg-[#392c7d]/10 flex items-center justify-center text-[#392c7d] mt-0.5">
+                        <span className="flex-shrink-0 w-5 h-5 rounded-full bg-[#392c7d]/10 flex items-center justify-center text-[#392c7d] mt-1">
                           <svg xmlns="http://www.w3.org/2000/svg" className="h-3 w-3" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={3}>
                             <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
                           </svg>
                         </span>
-                        {item}
+                        <span>{item}</span>
                       </li>
                     ))}
                   </ul>
                 </div>
               </div>
 
-              {/* Who Needs / Benefits 2-Column */}
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16" data-aos="fade-up" data-aos-delay="100">
-
-                {/* Who Needs */}
-                <div className="bg-white p-6 md:p-8 rounded-2xl shadow-lg border border-gray-100">
+              {/* ================= WHO NEEDS / BENEFITS 2-COLUMN ================= */}
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-20" data-aos="fade-up" data-aos-delay="100">
+                <div className="bg-white p-8 rounded-2xl shadow-lg border border-gray-100 hover:shadow-xl transition-all duration-300">
                   <h3 className="text-xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-[#392c7d] to-[#ff6b35] mb-4">
                     Who Needs MSME Registration?
                   </h3>
-                  <ul className="space-y-2">
+                  <ul className="space-y-3">
                     {[
                       "Micro, Small, and Medium Enterprises engaged in manufacturing or services",
                       "Startups and existing businesses seeking government incentives",
@@ -184,18 +188,16 @@ export default function MSME() {
                     ].map((item, index) => (
                       <li key={index} className="flex items-start gap-3 text-gray-600">
                         <span className="text-[#392c7d] mt-1">•</span>
-                        {item}
+                        <span>{item}</span>
                       </li>
                     ))}
                   </ul>
                 </div>
-
-                {/* Benefits */}
-                <div className="bg-white p-6 md:p-8 rounded-2xl shadow-lg border border-gray-100">
+                <div className="bg-white p-8 rounded-2xl shadow-lg border border-gray-100 hover:shadow-xl transition-all duration-300">
                   <h3 className="text-xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-[#392c7d] to-[#ff6b35] mb-4">
                     Benefits of MSME Registration
                   </h3>
-                  <ul className="space-y-2">
+                  <ul className="space-y-3">
                     {[
                       "Collateral-free loans from banks",
                       "Subsidies on patent, trademark, and ISO registrations",
@@ -206,16 +208,18 @@ export default function MSME() {
                     ].map((item, index) => (
                       <li key={index} className="flex items-start gap-3 text-gray-600">
                         <span className="text-[#392c7d] mt-1">•</span>
-                        {item}
+                        <span>{item}</span>
                       </li>
                     ))}
                   </ul>
                 </div>
               </div>
 
-              {/* Complications Section */}
-              <div className="bg-gradient-to-r from-red-50 to-orange-50 p-6 md:p-8 rounded-2xl border border-red-100 mb-16" data-aos="fade-up">
-                <h3 className="text-xl font-bold text-red-600 mb-4">Complications Without MSME Registration</h3>
+              {/* ================= COMPLICATIONS SECTION ================= */}
+              <div className="bg-gradient-to-r from-red-50 to-orange-50 p-8 rounded-2xl border border-red-100 mb-20" data-aos="fade-up">
+                <h3 className="text-xl font-bold text-red-600 mb-4 flex items-center gap-2">
+                  <span className="text-2xl">⚠️</span> Complications Without MSME Registration
+                </h3>
                 <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   {[
                     "No eligibility for MSME subsidies and incentives",
@@ -225,16 +229,16 @@ export default function MSME() {
                   ].map((item, index) => (
                     <li key={index} className="flex items-start gap-3 text-gray-700 text-sm">
                       <span className="text-red-500 mt-1">✗</span>
-                      {item}
+                      <span>{item}</span>
                     </li>
                   ))}
                 </ul>
               </div>
 
-              {/* TABLE 1: Documents Required */}
-              <div className="bg-[#f8fafc] p-6 md:p-8 rounded-2xl border border-gray-200 mb-16" data-aos="fade-up">
+              {/* ================= DOCUMENTS TABLE ================= */}
+              <div className="bg-[#f8fafc] p-8 rounded-2xl border border-gray-200 mb-20" data-aos="fade-up">
                 <h3 className="text-2xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-[#392c7d] to-[#ff6b35] mb-6 text-center">
-                  Documents Required for MSME Registration
+                  Documents Required
                 </h3>
                 <div className="overflow-x-auto rounded-xl border border-gray-200 bg-white">
                   <table className="w-full text-sm text-left">
@@ -265,17 +269,17 @@ export default function MSME() {
                 </div>
               </div>
 
-              {/* TABLE 2: Classification of MSMEs */}
-              <div className="bg-[#f8fafc] p-6 md:p-8 rounded-2xl border border-gray-200 mb-16" data-aos="fade-up">
+              {/* ================= CLASSIFICATION TABLE ================= */}
+              <div className="bg-[#f8fafc] p-8 rounded-2xl border border-gray-200 mb-20" data-aos="fade-up">
                 <h3 className="text-2xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-[#392c7d] to-[#ff6b35] mb-6 text-center">
-                  Classification of MSMEs (As per latest criteria)
+                  Classification of MSMEs
                 </h3>
                 <div className="overflow-x-auto rounded-xl border border-gray-200 bg-white">
                   <table className="w-full text-sm text-left">
                     <thead className="bg-gradient-to-r from-[#392c7d] to-[#2a1f63] text-white">
                       <tr>
                         <th className="px-6 py-4 rounded-tl-xl">Type</th>
-                        <th className="px-6 py-4">Investment (Plant & Machinery)</th>
+                        <th className="px-6 py-4">Investment</th>
                         <th className="px-6 py-4 rounded-tr-xl">Annual Turnover</th>
                       </tr>
                     </thead>
@@ -296,11 +300,11 @@ export default function MSME() {
                 </div>
               </div>
 
-              {/* FAQ SECTION */}
-              <div className="max-w-3xl mx-auto mb-16" data-aos="fade-up">
+              {/* ================= FAQ SECTION ================= */}
+              <div className="max-w-3xl mx-auto mb-20" data-aos="fade-up" id="faq">
                 <div className="text-center mb-10">
                   <h3 className="text-2xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-[#392c7d] to-[#ff6b35]">
-                    FAQs on MSME Registration
+                    Frequently Asked Questions
                   </h3>
                   <div className="w-20 h-1 mx-auto rounded-full bg-gradient-to-r from-[#392c7d] to-[#ff875a]"></div>
                 </div>
@@ -328,7 +332,7 @@ export default function MSME() {
                 </div>
               </div>
 
-              {/* CTA SECTION */}
+              {/* ================= CTA SECTION ================= */}
               <div
                 className="max-w-4xl mx-auto bg-gradient-to-br from-[#f8f5ff] via-white to-[#fff5f0] rounded-3xl shadow-2xl border border-gray-100 overflow-hidden"
                 data-aos="fade-up"
@@ -363,7 +367,6 @@ export default function MSME() {
                     </div>
                   </div>
                   <div className="relative h-64 md:h-auto min-h-[300px] bg-white flex items-center justify-center">
-                    {/* Replace src with your actual image path */}
                     <img
                       src={gstImageRegistration || "https://img.freepik.com/free-vector/team-goals-concept-illustration_114360-5175.jpg"}
                       alt="MSME Registration Support"
@@ -381,7 +384,7 @@ export default function MSME() {
         <section className="mx-auto max-w-6xl px-6 py-20">
           <Eyebrow>End-to-end service</Eyebrow>
           <h2 className="mt-3 font-display text-3xl text-[#101B33] sm:text-4xl">We handle it, start to finish</h2>
-          <p className="mt-3 max-w-2xl text-[#4B5265]">
+          <p className="mt-3 max-w-6xl text-[#4B5265] mx-auto">
             From preparing your details to generating the certificate — while you focus on
             running the business.
           </p>
@@ -428,7 +431,7 @@ export default function MSME() {
     
 
         {/* ---------------------------------------------------------- TESTIMONIALS */}
-        <section className="mx-auto max-w-6xl px-6 py-20">
+        {/* <section className="mx-auto max-w-6xl px-6 py-20">
           <Eyebrow>Client voices</Eyebrow>
           <h2 className="mt-3 font-display text-3xl text-[#101B33] sm:text-4xl">What clients say about us</h2>
 
@@ -448,7 +451,7 @@ export default function MSME() {
               </figure>
             ))}
           </div>
-        </section>
+        </section> */}
 
         <Footer />
       </div>

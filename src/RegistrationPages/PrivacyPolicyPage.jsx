@@ -59,7 +59,7 @@ export default function PrivacyPolicyPage() {
 
         {/* Subheading / Description - Added mx-auto to ensure it stays centered */}
         <p 
-          className="text-lg text-gray-600 leading-relaxed max-w-2xl mx-auto !ml-[155px]"
+          className="text-lg text-gray-600 leading-relaxed max-w-4xl mx-auto px-4"
           data-aos="fade-up"
           data-aos-delay="300"
         >

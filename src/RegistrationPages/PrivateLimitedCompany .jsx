@@ -3,7 +3,8 @@ import NavbarPage from "../NavbarPage";
 import Footer from "../Footer";
 import AOS from "aos";
 import "aos/dist/aos.css";
-import { FaWhatsapp, FaCheckCircle, FaArrowRight, FaStar, FaShieldAlt, FaUsers, FaBuilding, FaBriefcase, FaHandHoldingHeart, FaQuoteLeft } from "react-icons/fa";
+import { FaWhatsapp, FaCheckCircle, FaArrowRight, FaStar, 
+  FaShieldAlt, FaUsers, FaBuilding, FaBriefcase, FaHandHoldingHeart} from "react-icons/fa";
 import { PopularServicesSection } from "../PresenceAndServices";
 // Replace with your actual image path
 import companyImage from "../assets/RegiHomeSection.png"; 
@@ -165,7 +166,7 @@ export default function PrivateLimitedCompany() {
               </p>
               <div className="flex flex-col sm:flex-row gap-4 mt-8 justify-center" >
                 <a 
-                  href="https://wa.me/918686748383?text=I%20am%20interested%20in%20Company%20Registration" 
+                  href="https://wa.me/919948471711?text=I%20am%20interested%20in%20Company%20Registration" 
                   target="_blank" 
                   rel="noopener noreferrer" 
                   className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-[#392c7d] text-white rounded-xl hover:bg-[#2a1f63] transition-all duration-300 shadow-lg"
@@ -413,169 +414,217 @@ export default function PrivateLimitedCompany() {
     </div>
   </div>
 </section>
-      {/* ================= COMPANY REGISTRATION & TESTIMONIALS SECTION ================= */}
-<section className="relative overflow-hidden py-20 md:py-28 bg-gradient-to-br from-[#f8f5ff] via-white to-[#f0edff]">
   
-  {/* Background Decorations */}
-  <div className="absolute top-0 left-0 -ml-32 -mt-32 h-[500px] w-[500px] rounded-full bg-[#392c7d]/5 blur-3xl pointer-events-none"></div>
-  <div className="absolute bottom-0 right-0 -mr-32 -mb-32 h-[500px] w-[500px] rounded-full bg-[#ff875a]/5 blur-3xl pointer-events-none"></div>
+{/* ================= COMPANY REGISTRATION TYPES ================= */}
+<section className="relative overflow-hidden py-16 md:py-24 bg-gradient-to-br from-[#faf9ff] via-white to-[#fff7f3]">
 
-  <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-    
-    {/* Section Header */}
-    <div 
-      className="text-center max-w-3xl mx-auto mb-16 !mt-[-40px]"
+  {/* Soft background decoration */}
+  <div className="absolute -top-32 -left-32 w-72 h-72 rounded-full bg-[#392c7d]/5 blur-3xl pointer-events-none"></div>
+  <div className="absolute -bottom-32 -right-32 w-72 h-72 rounded-full bg-[#ff875a]/5 blur-3xl pointer-events-none"></div>
+
+  <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    {/* ================= HEADER ================= */}
+    <div
+      className="text-center max-w-3xl mx-auto mb-12 md:mb-16"
       data-aos="fade-up"
-      data-aos-delay="100"
     >
-      <span className="inline-block px-4 py-1.5 rounded-full bg-[#392c7d]/10 text-[#392c7d] text-xs font-semibold uppercase tracking-wider mb-4">
-        Start Your Journey
+      <span className="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold uppercase tracking-[0.2em] text-[#392c7d] mb-4">
+        <span className="w-8 h-px bg-[#ff875a]"></span>
+        Company Registration
+        <span className="w-8 h-px bg-[#ff875a]"></span>
       </span>
-      <h2 className="text-4xl sm:text-5xl font-bold mb-4 text-transparent bg-clip-text bg-gradient-to-r from-[#392c7d] to-[#ff6b35]">
-        Types of Company Registration
+
+      <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-gray-900 leading-tight">
+        Choose the Right
+        <span className="block text-transparent bg-clip-text bg-gradient-to-r from-[#392c7d] to-[#ff875a]">
+          Business Structure
+        </span>
       </h2>
-      <div className="w-20 h-1 mx-auto rounded-full bg-gradient-to-r from-[#392c7d] to-[#ff875a]"></div>
-      <p className="text-gray-600 mt-4 text-lg max-w-xl mx-auto leading-relaxed !ml-[90px]">
-        Choosing the right structure is the first step to success. Here’s how we help founders, professionals, and entrepreneurs make the right choice.
+
+      <p className="mt-5 text-gray-600 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto">
+        Every business has different goals. We help you select and register
+        the right business structure based on your ownership, investment,
+        compliance needs, and future growth plans.
       </p>
     </div>
 
-    {/* Main Content Layout */}
-    <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
-      
-      {/* ===== LEFT COLUMN: HIGHLIGHT CARDS ===== */}
-      <div className="space-y-6" data-aos="fade-right" data-aos-delay="200">
-        
-        <div className="grid grid-cols-2 gap-4">
-          {/* Card 1: Startup */}
-          <div className="bg-white p-5 rounded-2xl shadow-lg border border-gray-100 hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
-            <div className="w-10 h-10 rounded-full bg-[#392c7d]/10 flex items-center justify-center text-[#392c7d] mb-3">
-              <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M13 10V3L4 14h7v7l9-11h-7z" /></svg>
-            </div>
-            <h4 className="font-bold text-gray-900 text-sm">Private Limited</h4>
-            <p className="text-xs text-gray-500 mt-1">Startups & Fundraising</p>
-            <span className="inline-block mt-2 text-[10px] bg-green-100 text-green-700 px-2 py-0.5 rounded-full">Best for VC Funding</span>
-          </div>
 
-          {/* Card 2: Professional */}
-          <div className="bg-white p-5 rounded-2xl shadow-lg border border-gray-100 hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
-            <div className="w-10 h-10 rounded-full bg-[#ff875a]/10 flex items-center justify-center text-[#ff875a] mb-3">
-              <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" /></svg>
-            </div>
-            <h4 className="font-bold text-gray-900 text-sm">LLP</h4>
-            <p className="text-xs text-gray-500 mt-1">Professionals & Services</p>
-            <span className="inline-block mt-2 text-[10px] bg-blue-100 text-blue-700 px-2 py-0.5 rounded-full">Low Compliance</span>
-          </div>
+    {/* ================= SERVICE LIST ================= */}
+    <div
+      className="max-w-4xl mx-auto"
+      data-aos="fade-up"
+      data-aos-delay="150"
+    >
 
-          {/* Card 3: Solopreneur */}
-          <div className="bg-white p-5 rounded-2xl shadow-lg border border-gray-100 hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
-            <div className="w-10 h-10 rounded-full bg-purple-100 flex items-center justify-center text-purple-600 mb-3">
-              <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" /></svg>
-            </div>
-            <h4 className="font-bold text-gray-900 text-sm">OPC</h4>
-            <p className="text-xs text-gray-500 mt-1">Solo Entrepreneurs</p>
-            <span className="inline-block mt-2 text-[10px] bg-purple-100 text-purple-700 px-2 py-0.5 rounded-full">Single Owner</span>
-          </div>
+      {/* Service Item */}
+      <div className="group border-b border-gray-200 py-6 sm:py-7 transition-all duration-300 hover:px-3">
+        <div className="flex items-center justify-between gap-4">
 
-          {/* Card 4: Small Business */}
-          <div className="bg-white p-5 rounded-2xl shadow-lg border border-gray-100 hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
-            <div className="w-10 h-10 rounded-full bg-orange-100 flex items-center justify-center text-orange-600 mb-3">
-              <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" /></svg>
-            </div>
-            <h4 className="font-bold text-gray-900 text-sm">Partnership</h4>
-            <p className="text-xs text-gray-500 mt-1">Small & Family Biz</p>
-            <span className="inline-block mt-2 text-[10px] bg-orange-100 text-orange-700 px-2 py-0.5 rounded-full">Lowest Cost</span>
-          </div>
-        </div>
+          <div className="flex items-center gap-4">
+            <span className="flex-shrink-0 w-10 h-10 rounded-full bg-[#392c7d]/10 text-[#392c7d] flex items-center justify-center font-bold text-sm group-hover:bg-[#392c7d] group-hover:text-white transition-all duration-300">
+              01
+            </span>
 
-        {/* Quick Comparison Note */}
-        <div className="bg-white p-6 rounded-2xl shadow-lg border border-gray-100">
-          <div className="flex items-start gap-4">
-            <div className="w-8 h-8 rounded-full bg-[#392c7d]/10 flex items-center justify-center text-[#392c7d] flex-shrink-0">
-              <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
-            </div>
             <div>
-              <h4 className="font-bold text-gray-900 text-sm">Need help choosing?</h4>
-              <p className="text-gray-500 text-xs">We guide you based on your capital, team size, and long-term goals.</p>
+              <h3 className="text-lg sm:text-xl font-semibold text-gray-900 group-hover:text-[#392c7d] transition-colors duration-300">
+                Private Limited Company
+              </h3>
+
+              <p className="text-sm text-gray-500 mt-1">
+                Ideal for startups, growing businesses and companies planning to raise investment.
+              </p>
             </div>
           </div>
+
+          <span className="hidden sm:block text-[#392c7d] text-xl transition-transform duration-300 group-hover:translate-x-2">
+            →
+          </span>
+
         </div>
-
-        {/* CTA Button */}
-        <a 
-          href="https://wa.me/918686748383?text=I%20am%20interested%20in%20Company%20Registration" 
-          target="_blank" 
-          rel="noopener noreferrer" 
-          className="inline-flex items-center justify-center gap-2 w-full py-4 bg-[#392c7d] text-white rounded-xl hover:bg-[#2a1f63] transition-all duration-300 shadow-lg shadow-[#392c7d]/30"
-        >
-          <FaWhatsapp className="text-lg" /> Chat with an Expert
-        </a>
-
       </div>
 
-      {/* ===== RIGHT COLUMN: TESTIMONIAL CARDS ===== */}
-      <div className="space-y-6" data-aos="fade-left" data-aos-delay="300">
-        
-        <div className="bg-white p-6 md:p-8 rounded-2xl shadow-xl border border-gray-100 relative overflow-hidden">
-          <div className="absolute top-0 right-0 -mr-8 -mt-8 w-24 h-24 rounded-full bg-[#392c7d]/5"></div>
-          
-          <div className="flex items-center gap-2 mb-4 text-[#ff875a] text-sm font-medium">
-            <FaQuoteLeft className="text-[#392c7d]/20 text-3xl" />
-            <span>Client Testimonial</span>
-          </div>
 
-          <p className="text-gray-700 leading-relaxed italic mb-6">
-            "Choosing the right business structure was confusing for us. The team at Zero Corporates sat down with us and explained the pros and cons of PLC vs LLP. We ended up registering our startup as a Private Limited Company, which was perfect for our future fundraising goals."
-          </p>
-          
-          <div className="flex items-center gap-4 pt-4 border-t border-gray-100">
-            <img src="https://i.pravatar.cc/150?img=12" alt="Client" className="w-12 h-12 rounded-full object-cover border-2 border-[#392c7d]/20" />
-            <div>
-              <h4 className="font-bold text-gray-900">Sneha Patel</h4>
-              <p className="text-sm text-gray-500">Co-Founder, UrbanCart</p>
-            </div>
-          </div>
-        </div>
+      {/* Service Item */}
+      <div className="group border-b border-gray-200 py-6 sm:py-7 transition-all duration-300 hover:px-3">
+        <div className="flex items-center justify-between gap-4">
 
-        {/* Second Testimonial (Smaller, secondary) */}
-        <div className="bg-white p-6 rounded-2xl shadow-lg border border-gray-100 relative overflow-hidden">
-          <div className="flex gap-3 items-start">
-            <div className="flex-shrink-0">
-              <img src="https://i.pravatar.cc/150?img=59" alt="Client" className="w-10 h-10 rounded-full object-cover border border-gray-200" />
-            </div>
+          <div className="flex items-center gap-4">
+            <span className="flex-shrink-0 w-10 h-10 rounded-full bg-[#ff875a]/10 text-[#ff875a] flex items-center justify-center font-bold text-sm group-hover:bg-[#ff875a] group-hover:text-white transition-all duration-300">
+              02
+            </span>
+
             <div>
-              <p className="text-sm text-gray-600 italic">
-                "I registered my LLP in just 5 days. They handled all the MCA filings. Super happy with the transparency."
+              <h3 className="text-lg sm:text-xl font-semibold text-gray-900 group-hover:text-[#ff875a] transition-colors duration-300">
+                LLP Registration
+              </h3>
+
+              <p className="text-sm text-gray-500 mt-1">
+                A flexible structure for professionals, partners and service-based businesses.
               </p>
-              <div className="mt-2 flex justify-between items-center">
-                <h4 className="text-xs font-bold text-gray-800">Rohit Sharma</h4>
-                <span className="text-[10px] text-gray-400">Architect Studio</span>
-              </div>
             </div>
           </div>
-        </div>
 
-        {/* Third Testimonial (Smaller, secondary) */}
-        <div className="bg-white p-6 rounded-2xl shadow-lg border border-gray-100 relative overflow-hidden">
-          <div className="flex gap-3 items-start">
-            <div className="flex-shrink-0">
-              <img src="https://i.pravatar.cc/150?img=2" alt="Client" className="w-10 h-10 rounded-full object-cover border border-gray-200" />
-            </div>
+          <span className="hidden sm:block text-[#ff875a] text-xl transition-transform duration-300 group-hover:translate-x-2">
+            →
+          </span>
+
+        </div>
+      </div>
+
+
+      {/* Service Item */}
+      <div className="group border-b border-gray-200 py-6 sm:py-7 transition-all duration-300 hover:px-3">
+        <div className="flex items-center justify-between gap-4">
+
+          <div className="flex items-center gap-4">
+            <span className="flex-shrink-0 w-10 h-10 rounded-full bg-[#392c7d]/10 text-[#392c7d] flex items-center justify-center font-bold text-sm group-hover:bg-[#392c7d] group-hover:text-white transition-all duration-300">
+              03
+            </span>
+
             <div>
-              <p className="text-sm text-gray-600 italic">
-                "As a solo freelancer, OPC was the best choice for me. Zero Corporates made the whole process feel effortless."
+              <h3 className="text-lg sm:text-xl font-semibold text-gray-900 group-hover:text-[#392c7d] transition-colors duration-300">
+                One Person Company
+              </h3>
+
+              <p className="text-sm text-gray-500 mt-1">
+                Designed for solo entrepreneurs who want complete ownership with a corporate identity.
               </p>
-              <div className="mt-2 flex justify-between items-center">
-                <h4 className="text-xs font-bold text-gray-800">Ananya Krishnan</h4>
-                <span className="text-[10px] text-gray-400">Freelance Designer</span>
-              </div>
             </div>
           </div>
-        </div>
 
+          <span className="hidden sm:block text-[#392c7d] text-xl transition-transform duration-300 group-hover:translate-x-2">
+            →
+          </span>
+
+        </div>
+      </div>
+
+
+      {/* Service Item */}
+      <div className="group border-b border-gray-200 py-6 sm:py-7 transition-all duration-300 hover:px-3">
+        <div className="flex items-center justify-between gap-4">
+
+          <div className="flex items-center gap-4">
+            <span className="flex-shrink-0 w-10 h-10 rounded-full bg-[#ff875a]/10 text-[#ff875a] flex items-center justify-center font-bold text-sm group-hover:bg-[#ff875a] group-hover:text-white transition-all duration-300">
+              04
+            </span>
+
+            <div>
+              <h3 className="text-lg sm:text-xl font-semibold text-gray-900 group-hover:text-[#ff875a] transition-colors duration-300">
+                Partnership Firm
+              </h3>
+
+              <p className="text-sm text-gray-500 mt-1">
+                Suitable for businesses operated by two or more partners sharing responsibilities.
+              </p>
+            </div>
+          </div>
+
+          <span className="hidden sm:block text-[#ff875a] text-xl transition-transform duration-300 group-hover:translate-x-2">
+            →
+          </span>
+
+        </div>
+      </div>
+
+
+      {/* Service Item */}
+      <div className="group border-b border-gray-200 py-6 sm:py-7 transition-all duration-300 hover:px-3">
+        <div className="flex items-center justify-between gap-4">
+
+          <div className="flex items-center gap-4">
+            <span className="flex-shrink-0 w-10 h-10 rounded-full bg-[#392c7d]/10 text-[#392c7d] flex items-center justify-center font-bold text-sm group-hover:bg-[#392c7d] group-hover:text-white transition-all duration-300">
+              05
+            </span>
+
+            <div>
+              <h3 className="text-lg sm:text-xl font-semibold text-gray-900 group-hover:text-[#392c7d] transition-colors duration-300">
+                Sole Proprietorship
+              </h3>
+
+              <p className="text-sm text-gray-500 mt-1">
+                A simple business structure for individuals starting small businesses and local ventures.
+              </p>
+            </div>
+          </div>
+
+          <span className="hidden sm:block text-[#392c7d] text-xl transition-transform duration-300 group-hover:translate-x-2">
+            →
+          </span>
+
+        </div>
       </div>
 
     </div>
+
+
+    {/* ================= BOTTOM MESSAGE ================= */}
+    <div
+      className="text-center mt-6 md:mt-14"
+      data-aos="fade-up"
+      data-aos-delay="250"
+    >
+      <p className="text-gray-600 mb-2 text-sm sm:text-base">
+        Not sure which structure is right for your business?
+        <span className="font-semibold text-gray-900">
+          {" "}Talk to our registration experts.
+        </span>
+      </p>
+
+      <a
+        href="https://wa.me/919948471711?text=I%20need%20help%20choosing%20a%20business%20structure"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="inline-flex items-center justify-center gap-2 px-7 !mt-4
+        py-3.5 rounded-full bg-[#392c7d] text-white font-semibold shadow-lg 
+        shadow-[#392c7d]/20 hover:bg-[#2d2265] hover:-translate-y-1 transition-all duration-300"
+      >
+        <FaWhatsapp className="text-lg" />
+        Talk to an Expert
+      </a>
+    </div>
+
   </div>
 </section>
          {/* <PresenceSection

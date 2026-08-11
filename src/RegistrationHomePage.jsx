@@ -459,7 +459,7 @@ export default function RegistrationHomePage() {
         Contact Us
       </h2>
       <div className="w-20 h-1 mx-auto rounded-full bg-gradient-to-r from-[#392c7d] to-[#ff875a]"></div>
-      <p className="text-gray-600 mt-4 text-lg max-w-2xl mx-auto">
+      <p className="text-gray-600 mt-4 text-lg max-w-3xl mx-auto">
         Have a question about registrations or compliance? Our experts are just a message away.
       </p>
     </div>
@@ -542,7 +542,7 @@ export default function RegistrationHomePage() {
               <input 
                 type="text" 
                 className="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#392c7d] focus:border-transparent transition placeholder:text-gray-400"
-                placeholder="John"
+                placeholder="Enter First Name"
               />
             </div>
             <div>
@@ -552,7 +552,7 @@ export default function RegistrationHomePage() {
               <input 
                 type="text" 
                 className="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#392c7d] focus:border-transparent transition placeholder:text-gray-400"
-                placeholder="Doe"
+                placeholder="Enter Last Name"
               />
             </div>
           </div>
@@ -565,7 +565,7 @@ export default function RegistrationHomePage() {
             <input 
               type="email" 
               className="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#392c7d] focus:border-transparent transition placeholder:text-gray-400"
-              placeholder="you@example.com"
+              placeholder="Enter Your Email"
             />
           </div>
 

@@ -10,7 +10,7 @@ import {
 
   FaShieldAlt, 
 
-  FaQuoteLeft,
+  // FaQuoteLeft,
   FaUserTie,
   FaChartLine
 } from "react-icons/fa";
@@ -105,7 +105,7 @@ export default function OnePersonCompany() {
               </p>
               <div className="flex flex-col sm:flex-row gap-4 mt-8 justify-center" >
                 <a 
-                  href="https://wa.me/918686748383?text=I%20am%20interested%20in%20OPC%20Registration" 
+                  href="https://wa.me/919948471711?text=I%20am%20interested%20in%20OPC%20Registration" 
                   target="_blank" 
                   rel="noopener noreferrer" 
                   className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-[#392c7d] text-white rounded-xl hover:bg-[#2a1f63] transition-all duration-300 shadow-lg"
@@ -375,7 +375,7 @@ export default function OnePersonCompany() {
       </section>
 
       {/* ================= TESTIMONIALS SECTION ================= */}
-      <section className="relative overflow-hidden py-20 md:py-28 bg-gradient-to-br from-[#f8f5ff] via-white to-[#f0edff]">
+      {/* <section className="relative overflow-hidden py-20 md:py-28 bg-gradient-to-br from-[#f8f5ff] via-white to-[#f0edff]">
         <div className="absolute top-0 left-0 -ml-32 -mt-32 h-[500px] w-[500px] rounded-full bg-[#392c7d]/5 blur-3xl pointer-events-none"></div>
         <div className="absolute bottom-0 right-0 -mr-32 -mb-32 h-[500px] w-[500px] rounded-full bg-[#ff875a]/5 blur-3xl pointer-events-none"></div>
 
@@ -394,7 +394,7 @@ export default function OnePersonCompany() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {/* Testimonial 1 */}
+           
             <div className="bg-white p-6 rounded-2xl shadow-xl border border-gray-100 relative overflow-hidden" data-aos="fade-up" data-aos-delay="200">
               <div className="absolute top-0 right-0 -mr-8 -mt-8 w-24 h-24 rounded-full bg-[#392c7d]/5"></div>
               <div className="flex items-center gap-2 mb-4 text-[#ff875a] text-sm font-medium">
@@ -413,7 +413,7 @@ export default function OnePersonCompany() {
               </div>
             </div>
 
-            {/* Testimonial 2 */}
+         
             <div className="bg-white p-6 rounded-2xl shadow-xl border border-gray-100 relative overflow-hidden" data-aos="fade-up" data-aos-delay="300">
               <div className="absolute top-0 right-0 -mr-8 -mt-8 w-24 h-24 rounded-full bg-[#392c7d]/5"></div>
               <div className="flex items-center gap-2 mb-4 text-[#ff875a] text-sm font-medium">
@@ -432,7 +432,7 @@ export default function OnePersonCompany() {
               </div>
             </div>
 
-            {/* Testimonial 3 */}
+          
             <div className="bg-white p-6 rounded-2xl shadow-xl border border-gray-100 relative overflow-hidden" data-aos="fade-up" data-aos-delay="400">
               <div className="absolute top-0 right-0 -mr-8 -mt-8 w-24 h-24 rounded-full bg-[#392c7d]/5"></div>
               <div className="flex items-center gap-2 mb-4 text-[#ff875a] text-sm font-medium">
@@ -452,7 +452,7 @@ export default function OnePersonCompany() {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
 
       <PopularServicesSection eyebrow="Beyond OPC Registration" />
       <Footer />
