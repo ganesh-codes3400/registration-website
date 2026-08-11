@@ -7,7 +7,7 @@ import {
   FaWhatsapp, 
   FaCheckCircle, 
   FaArrowRight, 
-  FaQuoteLeft,
+ 
   FaLeaf, 
   FaLock, 
   FaUtensils, 
@@ -105,7 +105,7 @@ export default function ISOCertification() {
               </p>
               <div className="flex flex-col sm:flex-row gap-4 mt-8 justify-center" >
                 <a 
-                  href="https://wa.me/918686748383?text=I%20am%20interested%20in%20ISO%20Certification" 
+                  href="https://wa.me/919948471711?text=I%20am%20interested%20in%20ISO%20Certification" 
                   target="_blank" 
                   rel="noopener noreferrer" 
                   className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-[#392c7d] text-white rounded-xl hover:bg-[#2a1f63] transition-all duration-300 shadow-lg"
@@ -331,7 +331,7 @@ export default function ISOCertification() {
       </p>
 
       <a
-        href="https://wa.me/918686748383?text=I%20am%20interested%20in%20ISO%20Certification"
+        href="https://wa.me/919948471711?text=I%20am%20interested%20in%20ISO%20Certification"
         target="_blank"
         rel="noopener noreferrer"
         className="group inline-flex items-center gap-3 rounded-full bg-white px-8 py-4 text-lg font-semibold text-[#392c7d] transition-all duration-300 hover:scale-105 hover:shadow-2xl"
@@ -352,150 +352,7 @@ export default function ISOCertification() {
     
       <PopularServicesSection eyebrow="Beyond ISO Certificate" />
 
-{/* ================= TESTIMONIALS SECTION ================= */}
-<section className="py-16 md:py-24 bg-white relative overflow-hidden">
-  
-  {/* Premium Background Decor */}
-  <div className="absolute top-0 left-0 -ml-20 -mt-20 h-64 w-64 rounded-full bg-[#392c7d]/5 blur-3xl pointer-events-none"></div>
-  <div className="absolute bottom-0 right-0 -mr-20 -mb-20 h-64 w-64 rounded-full bg-[#ff875a]/5 blur-3xl pointer-events-none"></div>
 
-  <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-    
-    {/* Section Header */}
-    <div 
-      className="text-center max-w-3xl mx-auto mb-14"
-      data-aos="fade-up"
-      data-aos-delay="100"
-    >
-      <span className="inline-block px-4 py-1.5 rounded-full bg-[#392c7d]/10 text-[#392c7d] text-xs font-semibold uppercase tracking-wider mb-4">
-        Quality Assurance
-      </span>
-      <h2 className="text-3xl sm:text-4xl font-bold mb-4 text-transparent bg-clip-text bg-gradient-to-r from-[#392c7d] to-[#ff6b35]">
-        Certified by ISO Standards
-      </h2>
-      <div className="w-24 h-1 mx-auto rounded-full bg-gradient-to-r from-[#392c7d] to-[#ff875a]"></div>
-      <p className="text-gray-600 mt-4 text-lg max-w-3xl mx-auto">
-        Real success stories from businesses that achieved international quality standards with our help.
-      </p>
-    </div>
-
-    {/* Testimonial Cards Grid */}
-    <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-      
-      {/* Card 1: Manufacturing Company (ISO 9001) */}
-      <div 
-        className="group bg-white p-8 rounded-2xl border border-gray-100 shadow-lg hover:shadow-2xl hover:shadow-[#392c7d]/10 transition-all duration-300 hover:-translate-y-2 relative overflow-hidden"
-        data-aos="fade-up"
-        data-aos-delay="200"
-      >
-        <div className="absolute top-0 right-0 -mr-12 -mt-12 w-32 h-32 rounded-full bg-[#392c7d]/5 transition-all duration-300 group-hover:scale-150"></div>
-        
-        <div className="relative z-10 flex items-center gap-1 mb-4">
-          {[...Array(5)].map((_, i) => (
-            <FaStar key={i} className="text-[#ff875a] text-sm" />
-          ))}
-        </div>
-
-        <div className="relative z-10 mb-4">
-          <FaQuoteLeft className="text-3xl text-[#392c7d]/10 group-hover:text-[#392c7d]/20 transition-colors duration-300" />
-        </div>
-
-        <div className="relative z-10">
-          <p className="text-gray-600 leading-relaxed text-sm italic mb-6">
-            "We were losing government tenders because we lacked ISO 9001 certification. Zero Corporates guided us through the entire documentation and audit process. Within weeks, we were certified and ready to bid!"
-          </p>
-          
-          <div className="flex items-center gap-4 pt-4 border-t border-gray-100">
-            <img 
-              src="https://i.pravatar.cc/150?img=50" 
-              alt="Client" 
-              className="w-12 h-12 rounded-full object-cover border-2 border-[#392c7d]/20 group-hover:border-[#392c7d] transition-colors duration-300" 
-            />
-            <div>
-              <h4 className="font-bold text-gray-900 text-sm">Max Willson</h4>
-              <p className="text-xs text-gray-500">Director, Sai Engineering Works</p>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      {/* Card 2: IT / Tech Company (ISO 27001) */}
-      <div 
-        className="group bg-white p-8 rounded-2xl border border-gray-100 shadow-lg hover:shadow-2xl hover:shadow-[#392c7d]/10 transition-all duration-300 hover:-translate-y-2 relative overflow-hidden"
-        data-aos="fade-up"
-        data-aos-delay="300"
-      >
-        <div className="absolute top-0 right-0 -mr-12 -mt-12 w-32 h-32 rounded-full bg-[#392c7d]/5 transition-all duration-300 group-hover:scale-150"></div>
-        
-        <div className="relative z-10 flex items-center gap-1 mb-4">
-          {[...Array(5)].map((_, i) => (
-            <FaStar key={i} className="text-[#ff875a] text-sm" />
-          ))}
-        </div>
-
-        <div className="relative z-10 mb-4">
-          <FaQuoteLeft className="text-3xl text-[#392c7d]/10 group-hover:text-[#392c7d]/20 transition-colors duration-300" />
-        </div>
-
-        <div className="relative z-10">
-          <p className="text-gray-600 leading-relaxed text-sm italic mb-6">
-            "As an IT services company, client data security is our top priority. Getting ISO 27001 certification was a game-changer for us. Zero Corporates helped us implement the required security controls and prepared us for the audit flawlessly."
-          </p>
-          
-          <div className="flex items-center gap-4 pt-4 border-t border-gray-100">
-            <img 
-              src="https://i.pravatar.cc/150?img=40" 
-              alt="Client" 
-              className="w-12 h-12 rounded-full object-cover border-2 border-[#392c7d]/20 group-hover:border-[#392c7d] transition-colors duration-300" 
-            />
-            <div>
-              <h4 className="font-bold text-gray-900 text-sm">Lilly</h4>
-              <p className="text-xs text-gray-500">CTO, SecureData Solutions</p>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      {/* Card 3: Food Processing (ISO 22000) */}
-      <div 
-        className="group bg-white p-8 rounded-2xl border border-gray-100 shadow-lg hover:shadow-2xl hover:shadow-[#392c7d]/10 transition-all duration-300 hover:-translate-y-2 relative overflow-hidden"
-        data-aos="fade-up"
-        data-aos-delay="400"
-      >
-        <div className="absolute top-0 right-0 -mr-12 -mt-12 w-32 h-32 rounded-full bg-[#392c7d]/5 transition-all duration-300 group-hover:scale-150"></div>
-        
-        <div className="relative z-10 flex items-center gap-1 mb-4">
-          {[...Array(5)].map((_, i) => (
-            <FaStar key={i} className="text-[#ff875a] text-sm" />
-          ))}
-        </div>
-
-        <div className="relative z-10 mb-4">
-          <FaQuoteLeft className="text-3xl text-[#392c7d]/10 group-hover:text-[#392c7d]/20 transition-colors duration-300" />
-        </div>
-
-        <div className="relative z-10">
-          <p className="text-gray-600 leading-relaxed text-sm italic mb-6">
-            "We wanted to expand our food products to international markets, but ISO 22000 was a mandatory requirement. Their team helped us set up our Food Safety Management System and we successfully passed the audit. Now we are exporting globally!"
-          </p>
-          
-          <div className="flex items-center gap-4 pt-4 border-t border-gray-100">
-            <img 
-              src="https://i.pravatar.cc/150?img=51" 
-              alt="Client" 
-              className="w-12 h-12 rounded-full object-cover border-2 border-[#392c7d]/20 group-hover:border-[#392c7d] transition-colors duration-300" 
-            />
-            <div>
-              <h4 className="font-bold text-gray-900 text-sm">Samules</h4>
-              <p className="text-xs text-gray-500">Founder, FreshBites Foods</p>
-            </div>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
       <Footer />
     </>
   );
