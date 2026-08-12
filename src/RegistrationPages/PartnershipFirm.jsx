@@ -46,7 +46,7 @@ export default function PartnershipFirm() {
               </h1>
               <p className="text-lg text-gray-600 leading-relaxed mb-8">
                 <strong>We Provide Complete Partnership Firm Registration Services.</strong> 
-                At Zero Corporates, we provide end-to-end Partnership Firm registration services in India. 
+                At Registrations, we provide end-to-end Partnership Firm registration services in India. 
                 Our team assists you right from drafting the partnership deed to completing registration 
                 with the Registrar of Firms.
               </p>
@@ -100,7 +100,7 @@ export default function PartnershipFirm() {
             </div>
             
             <p className=" pt-10 text-center text-gray-600 leading-relaxed">
-              With Zero Corporates, you don’t just register your partnership firm — you set up your 
+              With Registrations, you don’t just register your partnership firm — you set up your 
               business with a reliable partner who ensures compliance and legal security.
             </p>
           </div>

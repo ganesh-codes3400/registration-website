@@ -110,7 +110,7 @@ export default function TradeLicense() {
                 </span>
               </h1>
               <p className="text-lg text-gray-600 leading-relaxed mb-8">
-                We provide end-to-end Trade License Registration services at Zero Corporates. 
+                We provide end-to-end Trade License Registration services at Registrations. 
                 We simplify the entire process of obtaining your Trade License—from guiding you 
                 on required documents to filing your application with the municipal authorities.
               </p>

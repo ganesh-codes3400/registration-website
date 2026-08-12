@@ -510,7 +510,7 @@ export default function RegistrationHomePage() {
               </div>
               <div>
                 <p className="text-sm text-gray-300 uppercase tracking-wider">Email us</p>
-                <p className="font-medium text-white">info-registrations.com</p>
+                <p className="font-medium text-white">info@registration-s.com</p>
               </div>
             </div>
 

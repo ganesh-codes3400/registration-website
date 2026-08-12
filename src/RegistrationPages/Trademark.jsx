@@ -94,7 +94,7 @@ export default function Trademark() {
                 </span>
               </h1>
               <p className="text-lg text-gray-600 leading-relaxed mb-8">
-                At Zero Corporates, we provide complete Trademark Registration services in India – 
+                At Registrations, we provide complete Trademark Registration services in India – 
                 right from consultation to getting your brand officially registered. Our team ensures 
                 a smooth and hassle-free experience, handling all legal documentation, government filings, 
                 and follow-ups with the Trademark Registry.

@@ -69,7 +69,7 @@ export default function PrivacyPolicyPage() {
           data-aos="fade-up"
           data-aos-delay="300"
         >
-          At ZERO CORPORATES, we handle the details you provide with the utmost care. 
+          At REGISTRATIONS, we handle the details you provide with the utmost care. 
           This policy explains what information we collect and how we protect your privacy.
         </p>
   
@@ -110,7 +110,7 @@ export default function PrivacyPolicyPage() {
                 ))}
               </ul>
               <p className="text-sm text-gray-500 mt-6">
-                <strong>Note:</strong> ZERO CORPORATES does not collect any sensitive personal data beyond what is explicitly provided.
+                <strong>Note:</strong> REGISTRATIONS does not collect any sensitive personal data beyond what is explicitly provided.
               </p>
             </div>
             <div className="bg-[#f8f5ff] rounded-2xl p-8 shadow-lg border border-gray-100" data-aos="fade-left">
@@ -228,7 +228,7 @@ export default function PrivacyPolicyPage() {
             <div className="w-full md:w-2/3">
               <h2 className="text-3xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-[#392c7d] to-[#ff6b35] mb-4">Cookie Policy</h2>
               <p className="text-gray-600 leading-relaxed mb-4">
-                A cookie is a small text file placed on your device to enable various features of ZERO CORPORATES. 
+                A cookie is a small text file placed on your device to enable various features of REGISTRATIONS. 
                 You can change your browser settings to accept or reject cookies.
               </p>
               <p className="text-sm text-gray-500">
@@ -261,8 +261,12 @@ export default function PrivacyPolicyPage() {
                 <p className="text-sm text-gray-600">
                   If you have questions, please visit our <a href="/contact" className="text-[#392c7d] underline">Contact Us</a> page or write to us at:
                 </p>
-                <a href="mailto:info@zerocorporates.com" className="inline-block mt-3 font-medium text-[#392c7d] hover:text-[#2a1f63] transition-colors">
-                  info@zerocorporates.com
+                <a 
+                  href="https://mail.google.com/mail/?view=cm&fs=1&to=info@registration-s.com"
+                  target="_blank"
+                  rel="noopener noreferrer" 
+                  className="inline-block mt-3 font-medium text-[#392c7d] hover:text-[#2a1f63] transition-colors">
+                  info@registration-s.com
                 </a>
               </div>
             </div>

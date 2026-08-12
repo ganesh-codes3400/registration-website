@@ -142,7 +142,7 @@ export default function MSME() {
                 {/* Left: Description */}
                 <div className="space-y-6">
                   <p className="text-gray-700 leading-relaxed text-lg">
-                    <span className="font-bold text-[#392c7d]">We Provide End-to-End MSME Registration Service.</span> At <strong>Zero Corporates</strong>, we offer complete assistance for MSME Registration.
+                    <span className="font-bold text-[#392c7d]">We Provide End-to-End MSME Registration Service.</span> At <strong>Registrations</strong>, we offer complete assistance for MSME Registration.
                   </p>
                   <div className="bg-[#f8f5ff] p-6 rounded-2xl border border-[#392c7d]/10">
                     <p className="text-gray-700 leading-relaxed">

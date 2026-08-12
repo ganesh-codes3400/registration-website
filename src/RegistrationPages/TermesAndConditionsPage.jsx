@@ -86,7 +86,7 @@ export default function TermsAndConditionsPage() {
               <div>
                 <h2 className="text-2xl font-bold text-[#392c7d] mb-2">User's Acknowledgment & Acceptance</h2>
                 <p className="text-gray-600 leading-relaxed mb-4">
-                  ZERO CORPORATES ("Us" or "We") provides the ZERO CORPORATES website and various related services (collectively, the "Site") to you, the user, subject to your compliance with all the terms, conditions, and notices contained or referenced herein (the "Terms and Conditions").
+                  REGISTRATIONS ("Us" or "We") provides the REGISTRATIONS website and various related services (collectively, the "Site") to you, the user, subject to your compliance with all the terms, conditions, and notices contained or referenced herein (the "Terms and Conditions").
                 </p>
                 <div className="bg-[#fff5f0] border-l-4 border-[#ff875a] p-4 rounded-r-lg">
                   <p className="text-sm font-semibold text-gray-800">
@@ -201,7 +201,7 @@ export default function TermsAndConditionsPage() {
                   Intellectual Property Information
                 </h2>
                 <p className="text-gray-600 leading-relaxed mb-6">
-                  Copyright (c) January, 2022, ZERO CORPORATES. All Rights Reserved. All content presented on this site is protected by copyrights, trademarks, service marks, patents, or other proprietary rights.
+                  Copyright (c) January, 2022, REGISTRATIONS. All Rights Reserved. All content presented on this site is protected by copyrights, trademarks, service marks, patents, or other proprietary rights.
                 </p>
                 <div className="bg-white p-5 rounded-2xl border border-gray-100 shadow-sm">
                   <p className="text-sm text-gray-700">
@@ -229,7 +229,7 @@ export default function TermsAndConditionsPage() {
                 <h3 className="text-xl font-bold text-gray-900">Disclaimer of Warranties</h3>
               </div>
               <p className="text-gray-600 text-sm leading-relaxed">
-                This report is prepared based on publicly available information. While due care has been taken, ZERO CORPORATES does not guarantee the accuracy, completeness, reliability, or fitness for any particular purpose.
+                This report is prepared based on publicly available information. While due care has been taken, REGISTRATIONS does not guarantee the accuracy, completeness, reliability, or fitness for any particular purpose.
               </p>
               <div className="mt-4 bg-gray-50 p-3 rounded-lg border border-gray-200">
                 <p className="text-xs text-gray-600">
@@ -273,10 +273,12 @@ export default function TermsAndConditionsPage() {
            <div className="flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-3 bg-white px-6 py-4 rounded-full shadow-sm border border-gray-200 max-w-xs sm:max-w-md mx-auto">
         <span className="text-gray-600 text-sm whitespace-nowrap">Contact us at:</span>
         <a 
-          href="mailto:info@zerocorporates.com" 
+          href="https://mail.google.com/mail/?view=cm&fs=1&to=info@registration-s.com"
+          target="_blank"
+          rel="noopener noreferrer" 
           className="font-medium text-[#392c7d] hover:text-[#2a1f63] transition-colors text-sm break-all text-center leading-tight"
         >
-          info@zerocorporates.com
+          info@registration-s.com
         </a>
       </div>
           </div>
@@ -315,8 +317,12 @@ export default function TermsAndConditionsPage() {
           <div className="mt-12 text-center" data-aos="fade-up">
             <p className="text-gray-500 text-sm">
               If you notice any user violating these Terms and Conditions, please contact us at{" "}
-              <a href="info@zerocorporates.com" className="text-[#392c7d] font-medium hover:underline">
-                info@zerocorporates.com
+              <a   
+              href="https://mail.google.com/mail/?view=cm&fs=1&to=info@registration-s.com"
+              target="_blank"
+              rel="noopener noreferrer"  
+              className="text-[#392c7d] font-medium hover:underline">
+                info@registration-s.com
               </a>
             </p>
           </div>

@@ -143,8 +143,12 @@ export default function Footer() {
                 <li className="flex items-center gap-3">
                   <FaEnvelope className="text-[#ffffff]" />
                   <div>
-                    <a href="mailto:info@zerocorporates.com" className="text-gray-300 hover:text-white transition text-sm">
-                      info-registrations.com
+                    <a 
+                    href="https://mail.google.com/mail/?view=cm&fs=1&to=info@registration-s.com"
+                    target="_blank"
+                    rel="noopener noreferrer" 
+                    className="text-gray-300 hover:text-white transition text-sm">
+                      info@registration-s.com
                     </a>
                   </div>
                 </li>

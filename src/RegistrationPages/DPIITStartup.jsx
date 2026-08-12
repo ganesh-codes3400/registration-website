@@ -363,7 +363,7 @@ export default function DPIITStartup() {
         Ready to Register Your Startup?
       </h3>
 
-      <p className="mt-4 max-w-2xl mx-auto text-white/90 leading-8">
+      <p className="mt-4 max-w-4xl mx-auto text-white/90 leading-8">
         Unlock Startup India benefits including tax exemptions, easier
         compliance, government funding opportunities, and investor
         recognition with our hassle-free DPIIT Registration service.

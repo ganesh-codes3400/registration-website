@@ -6,11 +6,11 @@ import "aos/dist/aos.css";
 import { FaWhatsapp, FaCheckCircle, FaArrowRight, FaStar, 
   FaShieldAlt, FaUsers, FaBuilding, FaBriefcase, FaHandHoldingHeart} from "react-icons/fa";
 import { PopularServicesSection } from "../PresenceAndServices";
-// Replace with your actual image path
-import companyImage from "../assets/RegiHomeSection.png"; 
+import companyImage  from '../assets/companyRegistration.png'
+
 import {Link} from 'react-router-dom'
 import { ArrowRight } from "lucide-react";
-// Helper component for the "View More" internal link
+
 import SEO from '../SEO'
 
 const ViewMoreLink = ({ to }) => (
@@ -453,7 +453,7 @@ export default function CompanyRegistartion() {
         </span>
       </h2>
 
-      <p className="mt-5 text-gray-600 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto">
+      <p className="mt-5 text-gray-600 text-base sm:text-lg leading-relaxed max-w-4xl mx-auto">
         Every business has different goals. We help you select and register
         the right business structure based on your ownership, investment,
         compliance needs, and future growth plans.
