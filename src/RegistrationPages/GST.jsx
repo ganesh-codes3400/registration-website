@@ -11,8 +11,8 @@ import {
 } from "lucide-react";
 
 // Replace with your actual image path
-import gstImage from "../assets/gst.png"; // or use a public URL
-import gstImageRegistration from "../assets/gst-registration.png"
+import gstImage from "../assets/optimized/gst.webp"
+import gstImageRegistration from "../assets/optimized/gst-registration.webp"
 import SEO from "../SEO";
 
 function Eyebrow({ children }) {
@@ -116,7 +116,7 @@ export default function GST() {
             {/* Right Image */}
             <div className="relative flex justify-center lg:justify-end" data-aos="fade-left">
               <div className="w-full max-w-lg rounded-2xl overflow-hidden shadow-2xl shadow-[#392c7d]/10 border border-gray-100 bg-white p-2">
-                <img src={gstImage} alt="GST Registration" className="w-full h-auto object-cover rounded-xl" />
+                <img src={gstImage} loading="lazy" decoding="async" alt="GST Registration" className="w-full h-auto object-cover rounded-xl" />
               </div>
             </div>
           </div>
@@ -349,6 +349,7 @@ export default function GST() {
                 <div className="relative h-64 md:h-auto min-h-[300px] bg-white flex items-center justify-center">
               <img 
                 src={gstImageRegistration}
+                loading="lazy" decoding="async"
                 alt="GST Registration Support" 
                 className="w-full h-full object-contain p-4"
               />

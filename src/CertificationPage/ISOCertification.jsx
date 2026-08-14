@@ -19,7 +19,7 @@ import {
 import {PopularServicesSection } from "../PresenceAndServices";
 import SEO from '../SEO'
 // Replace with your actual image path
-import isoImage from "../assets/isocertificate.png"; 
+import isoImage from "../assets/optimized/isocertificate.webp"; 
 
 export default function ISOCertification() {
   useEffect(() => {
@@ -124,7 +124,7 @@ export default function ISOCertification() {
             {/* Right Image */}
             <div className="relative flex justify-center lg:justify-end" data-aos="fade-left">
               <div className="w-full max-w-lg rounded-2xl overflow-hidden shadow-2xl shadow-[#392c7d]/10 border border-gray-100 bg-white p-2">
-                <img src={isoImage} alt="ISO Certification" className="w-full h-auto object-cover rounded-xl" />
+                <img src={isoImage}loading="lazy" decoding="async" alt="ISO Certification" className="w-full h-auto object-cover rounded-xl" />
               </div>
             </div>
           </div>

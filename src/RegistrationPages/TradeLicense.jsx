@@ -14,10 +14,9 @@ import {
   FaBuilding,
 
 } from "react-icons/fa";
-import {  PopularServicesSection } from "../PresenceAndServices";
 
-// Replace with your actual image path
-import tradeLicenseImage from "../assets/tradelicence.png"; 
+import {  PopularServicesSection } from "../PresenceAndServices";
+import tradeLicenseImage from "../assets/optimized/tradelicence.webp"; 
 
 export default function TradeLicense() {
   useEffect(() => {
@@ -129,7 +128,7 @@ export default function TradeLicense() {
             {/* Right Image */}
             <div className="relative flex justify-center lg:justify-end" data-aos="fade-left">
               <div className="w-full max-w-lg rounded-2xl overflow-hidden shadow-2xl shadow-[#392c7d]/10 border border-gray-100 bg-white p-2">
-                <img src={tradeLicenseImage} alt="Trade License Registration" className="w-full h-auto object-cover rounded-xl" />
+                <img src={tradeLicenseImage} loading="lazy" decoding="async" alt="Trade License Registration" className="w-full h-auto object-cover rounded-xl" />
               </div>
             </div>
           </div>

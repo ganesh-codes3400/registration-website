@@ -21,7 +21,7 @@ import {
 import {PopularServicesSection } from "../PresenceAndServices";
 
 // Replace with your actual image path
-import fssaiImage from "../assets/foodreg.png"; 
+import fssaiImage from "../assets/optimized/foodreg.webp"; 
 
 export default function FSSAI() {
   useEffect(() => {
@@ -131,7 +131,7 @@ export default function FSSAI() {
             {/* Right Image */}
             <div className="relative flex justify-center lg:justify-end" data-aos="fade-left">
               <div className="w-full max-w-lg rounded-2xl overflow-hidden shadow-2xl shadow-[#392c7d]/10 border border-gray-100 bg-white p-2">
-                <img src={fssaiImage} alt="FSSAI Registration" className="w-full h-auto object-cover rounded-xl" />
+                <img src={fssaiImage} loading="lazy" decoding="async" alt="FSSAI Registration" className="w-full h-auto object-cover rounded-xl" />
               </div>
             </div>
           </div>

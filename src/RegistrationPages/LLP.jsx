@@ -6,8 +6,8 @@ import "aos/dist/aos.css";
 import { FaWhatsapp, FaArrowRight, FaExclamationTriangle } from "react-icons/fa";
 import {  PopularServicesSection } from "../PresenceAndServices";
 // Replace with your actual image path
-import labourImage from "../assets/labourImage.png";
-import labourImage1 from "../assets/labourImage1.png"
+import labourImage from "../assets/optimized/labourImage.webp";
+import labourImage1 from "../assets/optimized/labourImage1.webp"
 import SEO from '../SEO'
 export default function LLP() {
   useEffect(() => {
@@ -65,7 +65,7 @@ export default function LLP() {
       {/* Right Image */}
       <div className="relative flex justify-center lg:justify-end" data-aos="fade-left">
         <div className="w-full max-w-lg rounded-2xl overflow-hidden shadow-2xl shadow-[#392c7d]/10 border border-gray-100 bg-white p-2">
-          <img src={labourImage} alt="Labour License Registration" className="w-full h-auto object-cover rounded-xl" />
+          <img src={labourImage} loading="lazy" decoding="async" alt="Labour License Registration" className="w-full h-auto object-cover rounded-xl" />
         </div>
       </div>
     </div>
@@ -251,6 +251,8 @@ export default function LLP() {
               <div className="relative h-64 md:h-auto min-h-[300px] bg-white flex items-center justify-center">
                 <img 
                   src={labourImage1} 
+                  loading="lazy" 
+                  decoding="async"
                   alt="Labour License Support" 
                   className="w-full h-full object-contain p-4"
                 />

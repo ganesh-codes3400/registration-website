@@ -16,7 +16,7 @@ import {
 import { PopularServicesSection } from "../PresenceAndServices";
 
 // Replace with your actual image path
-import pvtLtdComReg from "../assets/pvtltdcomreg.png";
+import pvtLtdComReg from "../assets/optimized/pvtltdcomreg.webp";
 
 export default function PrivateLimitedCompany() {
   useEffect(() => {
@@ -114,7 +114,7 @@ export default function PrivateLimitedCompany() {
             {/* Right Image */}
             <div className="relative flex justify-center lg:justify-end" data-aos="fade-left">
               <div className="w-full max-w-lg rounded-2xl overflow-hidden shadow-2xl shadow-[#392c7d]/10 border border-gray-100 bg-white p-2">
-                <img src={pvtLtdComReg} alt="Private Limited Company Registration" className="w-full h-auto object-cover rounded-xl" />
+                <img src={pvtLtdComReg} loading="lazy" decoding="async" alt="Private Limited Company Registration" className="w-full h-auto object-cover rounded-xl" />
               </div>
             </div>
           </div>

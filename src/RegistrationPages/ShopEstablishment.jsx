@@ -15,7 +15,7 @@ import {
   FaHandHoldingHeart
 } from "react-icons/fa";
 import {  PopularServicesSection } from "../PresenceAndServices";
-import shopEstablishment from '../assets/shopestablishmentreg.png';
+import shopEstablishment from '../assets/optimized/shopestablishmentreg.webp';
 
 export default function ShopEstablishment() {
   useEffect(() => {
@@ -112,7 +112,7 @@ export default function ShopEstablishment() {
             {/* Right Image */}
             <div className="relative flex justify-center lg:justify-end" data-aos="fade-left">
               <div className="w-full max-w-lg rounded-2xl overflow-hidden shadow-2xl shadow-[#392c7d]/10 border border-gray-100 bg-white p-2">
-                <img src={shopEstablishment} alt="Shop Establishment Registration" className="w-full h-auto object-cover rounded-xl" />
+                <img src={shopEstablishment} loading="lazy" decoding="async" alt="Shop Establishment Registration" className="w-full h-auto object-cover rounded-xl" />
               </div>
             </div>
           </div>

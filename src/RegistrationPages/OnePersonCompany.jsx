@@ -16,12 +16,8 @@ import {
   FaChartLine
 } from "react-icons/fa";
 import { PopularServicesSection } from "../PresenceAndServices";
-import OnePersonImageCompany from '../assets/onePersonCompanyRegistration.png'
-
-// Replace with your actual image path
-// import opcImage from "../assets/RegiHomeSection.png"; 
-
-import OnePersonImage1 from '../assets/onePersonImage1.png'
+import OnePersonImageCompany from '../assets/optimized/onePersonCompanyRegistration.webp'
+import OnePersonImage1 from '../assets/optimized/onePersonImage1.webp'
 
 export default function OnePersonCompany() {
   useEffect(() => {
@@ -125,7 +121,7 @@ export default function OnePersonCompany() {
             {/* Right Image */}
             <div className="relative flex justify-center lg:justify-end" data-aos="fade-left">
               <div className="w-full max-w-lg rounded-2xl overflow-hidden shadow-2xl shadow-[#392c7d]/10 border border-gray-100 bg-white p-2">
-                <img src={OnePersonImage1} alt="OPC Registration" className="w-full h-auto object-cover rounded-xl" />
+                <img src={OnePersonImage1} loading="lazy" decoding="async" alt="OPC Registration" className="w-full h-auto object-cover rounded-xl" />
               </div>
             </div>
           </div>
@@ -226,6 +222,7 @@ export default function OnePersonCompany() {
           {/* Image */}
           <img
             src={OnePersonImageCompany}
+            loading="lazy" decoding="async"
             alt="One Person Company Registration"
             className="w-full h-auto object-contain"
           />

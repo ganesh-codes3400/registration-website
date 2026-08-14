@@ -8,18 +8,12 @@ import {
   Factory,
   Rocket,
   Users,
-
-
- 
-
-  // Star,
-
 } from "lucide-react";
 import SEO from '../SEO'
 import NavbarPage from "../NavbarPage";
 import Footer from "../Footer";
 import { FaWhatsapp, FaArrowRight } from "react-icons/fa";
-import gstImageRegistration from '../assets/gst-registration.png'
+import gstImageRegistration from '../assets/optimized/gst-registration.webp'
 /* ---------------------------------------------------------------------- */
 /*  Content                                                                */
 /* ---------------------------------------------------------------------- */
@@ -41,7 +35,7 @@ const WHO_NEEDS = [
 
 
 
-console.log('hiiii, rayala')
+
 
 
 

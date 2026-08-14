@@ -7,8 +7,8 @@ import SEO from "../SEO";
 import { FaWhatsapp, FaCheckCircle, FaArrowRight } from "react-icons/fa";
 
 // Replace with your actual image path
-import partnerImage from "../assets/partnership.png"; // or use a public URL
-import partnerImage1 from '../assets/partnershipfirm1.png'
+import partnerImage from "../assets/optimized/partnership.webp"; // or use a public URL
+import partnerImage1 from '../assets/optimized/partnershipfirm1.webp'
 import { PopularServicesSection } from "../PresenceAndServices";
 export default function PartnershipFirm() {
   useEffect(() => {
@@ -65,7 +65,7 @@ export default function PartnershipFirm() {
             {/* Right Image */}
             <div className="relative flex justify-center lg:justify-end" data-aos="fade-left">
               <div className="w-full max-w-lg rounded-2xl overflow-hidden shadow-2xl shadow-[#392c7d]/10 border border-gray-100 bg-white p-2">
-                <img src={partnerImage} alt="Partnership Firm Registration" className="w-full h-auto object-cover rounded-xl" />
+                <img src={partnerImage} loading="lazy" decoding="async" alt="Partnership Firm Registration" className="w-full h-auto object-cover rounded-xl" />
               </div>
             </div>
           </div>
@@ -305,6 +305,7 @@ export default function PartnershipFirm() {
               <div className="relative h-64 md:h-auto min-h-[300px] bg-white flex items-center justify-center">
                 <img 
                   src={partnerImage1} 
+                  loading="lazy" decoding="async"
                   alt="Partnership Firm Support" 
                   className="w-full h-full object-contain p-4"
                 />

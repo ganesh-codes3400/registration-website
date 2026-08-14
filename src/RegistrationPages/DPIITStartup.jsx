@@ -15,13 +15,12 @@ import {
   FaGift,
   FaUsers,
   FaShieldAlt,
-  // FaQuoteLeft,
-  // FaStar
+  
 } from "react-icons/fa";
 import {  PopularServicesSection } from "../PresenceAndServices";
 import SEO from '../SEO'
 // Replace with your actual image path
-import startupImage from "../assets/DPIITStartup.png"; 
+import startupImage from "../assets/optimized/DPIITStartup.webp"; 
 
 export default function DPIITStartup() {
   useEffect(() => {
@@ -125,7 +124,7 @@ export default function DPIITStartup() {
             {/* Right Image */}
             <div className="relative flex justify-center lg:justify-end" data-aos="fade-left">
               <div className="w-full max-w-lg rounded-2xl overflow-hidden shadow-2xl shadow-[#392c7d]/10 border border-gray-100 bg-white p-2">
-                <img src={startupImage} alt="DPIIT Startup Registration" className="w-full h-auto object-cover rounded-xl" />
+                <img src={startupImage} loading="lazy" decoding="async" alt="DPIIT Startup Registration" className="w-full h-auto object-cover rounded-xl" />
               </div>
             </div>
           </div>

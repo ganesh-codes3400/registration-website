@@ -8,8 +8,8 @@ import { FaWhatsapp,  FaArrowRight, FaExclamationTriangle } from "react-icons/fa
 import { PopularServicesSection } from "../PresenceAndServices";
 
 // Replace with your actual image path
-import iecImage from "../assets/iecregistration.png"; // Or use a public URL
-import icereg1 from '../assets/iecreg1.png'
+import iecImage from "../assets/optimized/iecregistration.webp"; // Or use a public URL
+import icereg1 from '../assets/optimized/iecreg1.webp'
 export default function IEC() {
   useEffect(() => {
     AOS.init({ duration: 1000, once: true, offset: 100 });
@@ -86,6 +86,7 @@ export default function IEC() {
         <div className="relative w-full max-w-lg lg:max-w-xl rounded-2xl overflow-hidden shadow-2xl shadow-[#392c7d]/15 border border-gray-100 bg-white p-2 transition-transform hover:scale-[1.02] duration-300">
           <img 
             src={iecImage} 
+            loading="lazy" decoding="async"
             alt="IEC Registration" 
             className="w-full h-auto object-cover rounded-xl"
           />
@@ -306,6 +307,7 @@ export default function IEC() {
               <div className="relative h-64 md:h-auto min-h-[300px] bg-white flex items-center justify-center">
                 <img 
                   src={icereg1} 
+                  loading="lazy" decoding="async"
                   alt="IEC Registration Support" 
                   className="w-full h-full object-contain p-4"
                 />

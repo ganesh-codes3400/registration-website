@@ -19,9 +19,11 @@ import TermsAndConditionsPage from "./RegistrationPages/TermesAndConditionsPage"
 import PrivacyPolicyPage from './RegistrationPages/PrivacyPolicyPage'
 import Section8Company from "./RegistrationPages/Section8companypage";
 import PrivateLimitedCompany from "./RegistrationPages/PrivateLimitedCompany";
+import GoogleAnalytics from "./GoogleAnalytics";
 export default function App() {
   return (
      <BrowserRouter>
+      <GoogleAnalytics />
        <ScrollToTop />
        
       <Routes>

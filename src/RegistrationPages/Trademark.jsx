@@ -13,10 +13,10 @@ import {
   FaGavel,
   FaShieldAlt,
   FaHandHoldingHeart,
-  // FaStar, FaQuoteLeft 
+
 } from "react-icons/fa";
 import {PopularServicesSection } from "../PresenceAndServices";
-import imageTrade from '../assets/TrademarkReg.png';
+import imageTrade from '../assets/optimized/TrademarkReg.webp';
 
 export default function Trademark() {
   useEffect(() => {
@@ -114,7 +114,7 @@ export default function Trademark() {
             {/* Right Image */}
             <div className="relative flex justify-center lg:justify-end" data-aos="fade-left">
               <div className="w-full max-w-lg rounded-2xl overflow-hidden shadow-2xl shadow-[#392c7d]/10 border border-gray-100 bg-white p-2">
-                <img src={imageTrade} alt="Trademark Registration" className="w-full h-auto object-cover rounded-xl" />
+                <img src={imageTrade} loading="lazy" decoding="async" alt="Trademark Registration" className="w-full h-auto object-cover rounded-xl" />
               </div>
             </div>
           </div>

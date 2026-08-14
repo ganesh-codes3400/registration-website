@@ -9,7 +9,7 @@ import { FaWhatsapp, FaStar, FaBriefcase, FaHandHoldingHeart, FaRocket } from "r
 import {  PopularServicesSection } from "../PresenceAndServices";
 
 
-import heroImage from "../assets/soloregestration.png"; 
+import heroImage from "../assets/optimized/soloregestration.webp"; 
 
 
 export default function SoleProprietorship() {
@@ -74,7 +74,7 @@ export default function SoleProprietorship() {
             {/* Right Image */}
             <div className="relative flex justify-center lg:justify-end" data-aos="fade-left">
               <div className="w-full max-w-lg rounded-2xl overflow-hidden shadow-2xl shadow-[#392c7d]/10 border border-gray-100 bg-white p-2">
-                <img src={heroImage} alt="Sole Proprietorship Registration" className="w-full h-auto object-cover rounded-xl" />
+                <img src={heroImage} loading="lazy" decoding="async" alt="Sole Proprietorship Registration" className="w-full h-auto object-cover rounded-xl" />
               </div>
             </div>
           </div>
